@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>高考数学备考系统</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>高考数学备考系统</h1>
+    <nav>
+        <button class="nav-btn" data-page="dashboard">首页</button>
+        <button class="nav-btn" data-page="quiz">题库练习</button>
+        <button class="nav-btn" data-page="wrong">错题本</button>
+        <button class="nav-btn" data-page="report">学习报告</button>
+    </nav>
+</header>
+
+<main>
+    <!-- 首页 Dashboard -->
+    <section id="page-dashboard" class="page active">
+        <h2>今日概览</h2>
+        <div class="card">
+            <p>距离高考还有：<span id="countdown"></span> 天</p>
+            <label>
+                高考日期：
+                <input type="date" id="exam-date">
+                <button id="save-exam-date">保存日期</button>
+            </label>
+        </div>
+
+        <div class="card">
+            <h3>今日任务建议（数学）</h3>
+            <ul>
+                <li>复习 1 个模块（例如：函数、数列、解析几何……）</li>
+                <li>完成至少 <strong>20</strong> 道题（含选择/填空）</li>
+                <li>复习错题本中最近做错的题</li>
+            </ul>
+            <p>实际完成情况会在“学习报告”中统计。</p>
+        </div>
+
+        <div class="card">
+            <h3>快速开始</h3>
+            <button id="start-quick-quiz">开始 10 题随机关卡练习</button>
+        </div>
+    </section>
+
+    <!-- 题库练习 -->
+    <section id="page-quiz" class="page">
+        <h2>题库练习</h2>
+        <div class="card">
+            <h3>筛选条件</h3>
+            <label>
+                模块：
+                <select id="filter-module">
+                    <option value="">全部</option>
+                    <option value="函数">函数</option>
+                    <option value="数列">数列</option>
+                    <option value="解析几何">解析几何</option>
+                    <option value="概率统计">概率统计</option>
+                </select>
+            </label>
+            <label>
+                题型：
+                <select id="filter-type">
+                    <option value="">全部</option>
+                    <option value="选择题">选择题</option>
+                    <option value="填空题">填空题</option>
+                </select>
+            </label>
+            <label>
+                难度：
+                <select id="filter-diff">
+                    <option value="">全部</option>
+                    <option value="1">★（基础）</option>
+                    <option value="2">★★（中等）</option>
+                    <option value="3">★★★（较难）</option>
+                </select>
+            </label>
+            <button id="load-quiz">开始练习</button>
+        </div>
+
+        <div class="card" id="quiz-area" style="display:none;">
+            <div id="quiz-status">
+                <span id="quiz-progress"></span>
+                <span id="quiz-score"></span>
+            </div>
+            <div id="quiz-question"></div>
+            <div id="quiz-options"></div>
+            <div id="quiz-input-area"></div>
+            <button id="submit-answer">提交答案</button>
+            <div id="quiz-feedback"></div>
+            <div id="quiz-actions" style="display:none;">
+                <button id="next-question">下一题</button>
+                <button id="add-to-wrong">加入错题本</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 错题本 -->
+    <section id="page-wrong" class="page">
+        <h2>错题本</h2>
+        <div class="card">
+            <h3>筛选错题</h3>
+            <label>
+                模块：
+                <select id="wrong-filter-module">
+                    <option value="">全部</option>
+                    <option value="函数">函数</option>
+                    <option value="数列">数列</option>
+                    <option value="解析几何">解析几何</option>
+                    <option value="概率统计">概率统计</option>
+                </select>
+            </label>
+            <button id="load-wrong-list">加载错题</button>
+        </div>
+        <div class="card" id="wrong-list">
+            <!-- 动态生成错题列表 -->
+        </div>
+        <div class="card" id="wrong-practice" style="display:none;">
+            <h3>错题复习</h3>
+            <div id="wrong-question"></div>
+            <div id="wrong-options"></div>
+            <div id="wrong-input-area"></div>
+            <button id="wrong-submit-answer">提交答案</button>
+            <div id="wrong-feedback"></div>
+            <div id="wrong-actions" style="display:none;">
+                <button id="wrong-next-question">下一题</button>
+                <button id="wrong-mark-mastered">标记已掌握</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 学习报告 -->
+    <section id="page-report" class="page">
+        <h2>学习报告（数学）</h2>
+        <div class="card">
+            <h3>总体统计</h3>
+            <p>累计做题数量：<span id="stat-total-questions">0</span></p>
+            <p>累计正确数量：<span id="stat-total-correct">0</span></p>
+            <p>总体正确率：<span id="stat-total-accuracy">0%</span></p>
+        </div>
+        <div class="card">
+            <h3>按模块统计</h3>
+            <table id="stat-by-module">
+                <thead>
+                <tr>
+                    <th>模块</th>
+                    <th>做题数</th>
+                    <th>正确数</th>
+                    <th>正确率</th>
+                </tr>
+                </thead>
+                <tbody>
+                <!-- 由 JS 填充 -->
+                </tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>仅供学习使用 · 数据保存在浏览器本地（localStorage）</p>
+</footer>
+
+<script src="app.js"></script>
+<script src="quiz.js"></script>
+<script src="report.js"></script>
+</body>
+</html>
