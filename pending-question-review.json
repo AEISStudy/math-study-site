@@ -1,0 +1,13 @@
+{
+  "pendingQuestions": [
+    {
+      "source": "【0267】2027浙江天域名校协作体高三数学学科练习（试卷+答案）",
+      "sourceQuestionNo": 6,
+      "sourcePage": 1,
+      "reason": "原卷第6题公式指数/符号识别不够可靠，暂不进入可练题库，待人工对照原卷确认题干与答案。",
+      "answerKeyFromReference": "B（24）",
+      "topic": "数列/数列前n项和与递推",
+      "status": "待核题"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "河北适用高考数学真题来源索引",
+  "lastChecked": "2026-12-03",
+  "sources": [
+    {
+      "year": 2025,
+      "region": "河北",
+      "paperType": "新课标Ⅰ卷/全国一卷数学",
+      "source": "中国教育在线",
+      "paperUrl": "https://gaokao.eol.cn/shiti/sx/202506/t20250607_2673303.shtml",
+      "answerUrl": "https://yogor.cn/wp-content/uploads/2025/06/2025%E5%B9%B4%E6%96%B0%E9%AB%98%E8%80%83%E4%B8%80%E5%8D%B7%E6%95%B0%E5%AD%A6%E5%90%AB%E8%A7%A3%E6%9E%901.pdf",
+      "verified": true,
+      "note": "中国教育在线试题页及公开解析PDF均已检索；新课标Ⅰ卷适用地区明确含河北。尚未拆题入库。"
+    },
+    {
+      "year": 2024,
+      "region": "河北",
+      "paperType": "新课标Ⅰ卷/全国一卷数学",
+      "source": "中国教育在线历年真题入口",
+      "paperUrl": "https://down.jiaoyuwu.com/m00/bb/40/7baa12040f896650cf035f7cf0c628f2.pdf",
+      "answerUrl": "https://gaokao.eol.cn/shiti/sx/202406/t20240612_2616030_13.shtml",
+      "verified": true,
+      "note": "公开PDF文本可检索到2024新课标Ⅰ卷试题与解析；河北属于适用地区。尚未拆题入库。"
+    },
+    {
+      "year": 2023,
+      "region": "河北",
+      "paperType": "新课标Ⅰ卷/全国一卷数学",
+      "source": "中国教育在线历年真题入口",
+      "paperUrl": "https://gaokao.eol.cn/e_html/gk/gkst/2023st.shtml",
+      "answerUrl": "https://gaokao.eol.cn/e_html/gk/gkst/2023st.shtml",
+      "verified": true,
+      "note": "中国教育在线2023历年真题页；需选择新课标Ⅰ卷数学。河北为该卷适用地区。"
+    },
+    {
+      "year": 2022,
+      "region": "河北",
+      "paperType": "新课标Ⅰ卷/全国一卷数学",
+      "source": "高考直通车",
+      "paperUrl": "https://app.gaokaozhitongche.com/newsexam/h/YMOA9Ozg",
+      "answerUrl": "https://app.gaokaozhitongche.com/newsexam/h/YMOA9Ozg",
+      "verified": true,
+      "note": "2022新高考Ⅰ卷（河北）数学真题及参考答案页面。"
+    },
+    {
+      "year": 2021,
+      "region": "河北",
+      "paperType": "新高考Ⅰ卷数学",
+      "source": "高考直通车",
+      "paperUrl": "https://app.gaokaozhitongche.com/newsexam/h/Ew5vKJgz",
+      "answerUrl": "https://app.gaokaozhitongche.com/newsexam/h/Ew5vKJgz",
+      "verified": true,
+      "note": "2021新高考Ⅰ卷（河北）数学真题及参考答案页面。"
+    },
+    {
+      "year": 2020,
+      "region": "河北",
+      "paperType": "全国Ⅰ卷数学（当年旧高考卷型）",
+      "source": "高考真题公开汇总",
+      "paperUrl": "https://t.urongda.com/regions/hebei",
+      "answerUrl": "https://t.urongda.com/regions/hebei",
+      "verified": "index-only",
+      "note": "河北历年真题汇总页列出2020全国Ⅰ卷；需获取原卷并逐题拆分后再进入互动题库。"
+    }
+  ],
+  "status": "已登记2021—2025河北适用卷公开入口；真题逐题拆分、知识点核对与答案校验仍在进行，当前不计入交互题量。"
+}

@@ -1,8 +1,8 @@
 {
-  "version": "v2.4",
-  "questionCount": 133,
+  "version": "v2.8-source-linked",
+  "questionCount": 175,
   "knowledgePointCount": 77,
-  "coverageSummary": "当前草稿知识树的77个子知识点均至少有1道互动题作为基础覆盖；题量与难度不均衡，映射需人工审校。",
+  "coverageSummary": "新增已转换的真实来源选择题，按具体知识点进入每日练习；仍有大量题源索引待OCR与校验。",
   "mapping": [
     {
       "questionId": "f01",
@@ -1067,6 +1067,438 @@
       "knowledgePoint": "命题及其否定",
       "knowledgePointId": "sets-logic-03",
       "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "pred100-q001",
+      "moduleId": "sets-logic",
+      "moduleName": "集合与常用逻辑用语",
+      "knowledgePoint": "集合表示与基本运算",
+      "knowledgePointId": "sets-logic-01",
+      "mappingStatus": "文本提取题初分；需人工复核"
+    },
+    {
+      "questionId": "pred100-q003",
+      "moduleId": "sets-logic",
+      "moduleName": "集合与常用逻辑用语",
+      "knowledgePoint": "集合表示与基本运算",
+      "knowledgePointId": "sets-logic-01",
+      "mappingStatus": "文本提取题初分；需人工复核"
+    },
+    {
+      "questionId": "pred100-q005",
+      "moduleId": "sets-logic",
+      "moduleName": "集合与常用逻辑用语",
+      "knowledgePoint": "集合表示与基本运算",
+      "knowledgePointId": "sets-logic-01",
+      "mappingStatus": "文本提取题初分；需人工复核"
+    },
+    {
+      "questionId": "pred100-q006",
+      "moduleId": "inequality",
+      "moduleName": "不等式与最值",
+      "knowledgePoint": "一元二次不等式",
+      "knowledgePointId": "inequality-01",
+      "mappingStatus": "文本提取题初分；需人工复核"
+    },
+    {
+      "questionId": "pred100-q010",
+      "moduleId": "trig",
+      "moduleName": "三角函数与解三角形",
+      "knowledgePoint": "任意角与弧度制",
+      "knowledgePointId": "trig-01",
+      "mappingStatus": "文本提取题初分；需人工复核"
+    },
+    {
+      "questionId": "pred100-q021",
+      "moduleId": "complex",
+      "moduleName": "复数",
+      "knowledgePoint": "复数的代数运算",
+      "knowledgePointId": "complex-01",
+      "mappingStatus": "文本提取题初分；需人工复核"
+    },
+    {
+      "questionId": "pred100-q026",
+      "moduleId": "functions",
+      "moduleName": "函数",
+      "knowledgePoint": "函数零点与图像",
+      "knowledgePointId": "functions-06",
+      "mappingStatus": "文本提取题初分；需人工复核"
+    },
+    {
+      "questionId": "pred100-q031",
+      "moduleId": "counting",
+      "moduleName": "计数原理",
+      "knowledgePoint": "二项式定理",
+      "knowledgePointId": "counting-03",
+      "mappingStatus": "文本提取题初分；需人工复核"
+    },
+    {
+      "questionId": "pred100-q042",
+      "moduleId": "counting",
+      "moduleName": "计数原理",
+      "knowledgePoint": "排列与组合",
+      "knowledgePointId": "counting-02",
+      "mappingStatus": "文本提取题初分；需人工复核"
+    },
+    {
+      "questionId": "pred100-q049",
+      "moduleId": "solid",
+      "moduleName": "立体几何与空间向量",
+      "knowledgePoint": "空间点线面位置关系",
+      "knowledgePointId": "solid-01",
+      "mappingStatus": "文本提取题初分；需人工复核"
+    },
+    {
+      "questionId": "pred100-q050",
+      "moduleId": "sets-logic",
+      "moduleName": "集合与常用逻辑用语",
+      "knowledgePoint": "充分条件与必要条件",
+      "knowledgePointId": "sets-logic-04",
+      "mappingStatus": "文本提取题初分；需人工复核"
+    },
+    {
+      "questionId": "pred100-q053",
+      "moduleId": "sequence",
+      "moduleName": "数列",
+      "knowledgePoint": "等比数列",
+      "knowledgePointId": "sequence-02",
+      "mappingStatus": "文本提取题初分；需人工复核"
+    },
+    {
+      "questionId": "pred100-q067",
+      "moduleId": "derivative",
+      "moduleName": "导数及其应用",
+      "knowledgePoint": "切线方程",
+      "knowledgePointId": "derivative-02",
+      "mappingStatus": "文本提取题初分；需人工复核"
+    },
+    {
+      "questionId": "pred100-q076",
+      "moduleId": "derivative",
+      "moduleName": "导数及其应用",
+      "knowledgePoint": "最值与参数问题",
+      "knowledgePointId": "derivative-04",
+      "mappingStatus": "文本提取题初分；需人工复核"
+    },
+    {
+      "questionId": "pred100-q081",
+      "moduleId": "analytic",
+      "moduleName": "平面解析几何",
+      "knowledgePoint": "直线与圆",
+      "knowledgePointId": "analytic-01",
+      "mappingStatus": "文本提取题初分；需人工复核"
+    },
+    {
+      "questionId": "pred100-q089",
+      "moduleId": "inequality",
+      "moduleName": "不等式与最值",
+      "knowledgePoint": "基本不等式与最值",
+      "knowledgePointId": "inequality-03",
+      "mappingStatus": "文本提取题初分；需人工复核"
+    },
+    {
+      "questionId": "safe200-q008",
+      "moduleId": "sets-logic",
+      "moduleName": "集合与常用逻辑用语",
+      "knowledgePoint": "全称量词与存在量词",
+      "knowledgePointId": "sets-logic-05",
+      "mappingStatus": "文本提取题初分；需人工复核"
+    },
+    {
+      "questionId": "safe200-q064",
+      "moduleId": "solid",
+      "moduleName": "立体几何与空间向量",
+      "knowledgePoint": "多面体体积与表面积",
+      "knowledgePointId": "solid-05",
+      "mappingStatus": "文本提取题初分；需人工复核"
+    },
+    {
+      "questionId": "safe200-q098",
+      "moduleId": "complex",
+      "moduleName": "复数",
+      "knowledgePoint": "复数的代数运算",
+      "knowledgePointId": "complex-01",
+      "mappingStatus": "文本提取题初分；需人工复核"
     }
-  ]
+  ],
+  "newSourceQuestionCount": 18,
+  "records": [
+    {
+      "questionId": "ty27-01",
+      "source": "【0267】2027浙江天域名校协作体高三数学学科练习（试卷+答案）",
+      "sourceQuestionNo": 1,
+      "sourcePage": 1,
+      "moduleId": "sets-logic",
+      "knowledgePointId": "sets-logic-01",
+      "knowledgePointName": "集合表示与基本运算",
+      "mappingStatus": "按原题主考点人工初标；复合题可另标关联考点",
+      "answerVerified": true,
+      "manualCheck": false
+    },
+    {
+      "questionId": "ty27-02",
+      "source": "【0267】2027浙江天域名校协作体高三数学学科练习（试卷+答案）",
+      "sourceQuestionNo": 2,
+      "sourcePage": 1,
+      "moduleId": "complex",
+      "knowledgePointId": "complex-01",
+      "knowledgePointName": "复数的代数运算",
+      "mappingStatus": "按原题主考点人工初标；复合题可另标关联考点",
+      "answerVerified": true,
+      "manualCheck": false
+    },
+    {
+      "questionId": "ty27-03",
+      "source": "【0267】2027浙江天域名校协作体高三数学学科练习（试卷+答案）",
+      "sourceQuestionNo": 3,
+      "sourcePage": 1,
+      "moduleId": "sets-logic",
+      "knowledgePointId": "sets-logic-04",
+      "knowledgePointName": "充分条件与必要条件",
+      "mappingStatus": "按原题主考点人工初标；复合题可另标关联考点",
+      "answerVerified": true,
+      "manualCheck": false
+    },
+    {
+      "questionId": "ty27-04",
+      "source": "【0267】2027浙江天域名校协作体高三数学学科练习（试卷+答案）",
+      "sourceQuestionNo": 4,
+      "sourcePage": 1,
+      "moduleId": "trig",
+      "knowledgePointId": "trig-04",
+      "knowledgePointName": "三角函数图像与性质",
+      "mappingStatus": "按原题主考点人工初标；复合题可另标关联考点",
+      "answerVerified": true,
+      "manualCheck": false
+    },
+    {
+      "questionId": "ty27-05",
+      "source": "【0267】2027浙江天域名校协作体高三数学学科练习（试卷+答案）",
+      "sourceQuestionNo": 5,
+      "sourcePage": 1,
+      "moduleId": "probability",
+      "knowledgePointId": "probability-02",
+      "knowledgePointName": "互斥与独立事件",
+      "mappingStatus": "按原题主考点人工初标；复合题可另标关联考点",
+      "answerVerified": true,
+      "manualCheck": false
+    },
+    {
+      "questionId": "ty27-07",
+      "source": "【0267】2027浙江天域名校协作体高三数学学科练习（试卷+答案）",
+      "sourceQuestionNo": 7,
+      "sourcePage": 1,
+      "moduleId": "functions",
+      "knowledgePointId": "functions-07",
+      "knowledgePointName": "分段函数与抽象函数",
+      "mappingStatus": "按原题主考点人工初标；复合题可另标关联考点",
+      "answerVerified": true,
+      "manualCheck": false
+    },
+    {
+      "questionId": "ty27-08",
+      "source": "【0267】2027浙江天域名校协作体高三数学学科练习（试卷+答案）",
+      "sourceQuestionNo": 8,
+      "sourcePage": 2,
+      "moduleId": "analytic",
+      "knowledgePointId": "analytic-04",
+      "knowledgePointName": "双曲线",
+      "mappingStatus": "按原题主考点人工初标；复合题可另标关联考点",
+      "answerVerified": false,
+      "manualCheck": false
+    },
+    {
+      "questionId": "ty27-09",
+      "source": "【0267】2027浙江天域名校协作体高三数学学科练习（试卷+答案）",
+      "sourceQuestionNo": 9,
+      "sourcePage": 2,
+      "moduleId": "probability",
+      "knowledgePointId": "probability-06",
+      "knowledgePointName": "统计抽样与估计",
+      "mappingStatus": "按原题主考点人工初标；复合题可另标关联考点",
+      "answerVerified": true,
+      "manualCheck": false
+    },
+    {
+      "questionId": "ty27-10",
+      "source": "【0267】2027浙江天域名校协作体高三数学学科练习（试卷+答案）",
+      "sourceQuestionNo": 10,
+      "sourcePage": 2,
+      "moduleId": "solid",
+      "knowledgePointId": "solid-05",
+      "knowledgePointName": "多面体体积与表面积",
+      "mappingStatus": "按原题主考点人工初标；复合题可另标关联考点",
+      "answerVerified": true,
+      "manualCheck": false
+    },
+    {
+      "questionId": "ty27-11",
+      "source": "【0267】2027浙江天域名校协作体高三数学学科练习（试卷+答案）",
+      "sourceQuestionNo": 11,
+      "sourcePage": 2,
+      "moduleId": "derivative",
+      "knowledgePointId": "derivative-03",
+      "knowledgePointName": "单调性与极值",
+      "mappingStatus": "按原题主考点人工初标；复合题可另标关联考点",
+      "answerVerified": true,
+      "manualCheck": false
+    },
+    {
+      "questionId": "ty27-12",
+      "source": "【0267】2027浙江天域名校协作体高三数学学科练习（试卷+答案）",
+      "sourceQuestionNo": 12,
+      "sourcePage": 2,
+      "moduleId": "vectors",
+      "knowledgePointId": "vectors-03",
+      "knowledgePointName": "数量积与夹角",
+      "mappingStatus": "按原题主考点人工初标；复合题可另标关联考点",
+      "answerVerified": true,
+      "manualCheck": false
+    },
+    {
+      "questionId": "ty27-13",
+      "source": "【0267】2027浙江天域名校协作体高三数学学科练习（试卷+答案）",
+      "sourceQuestionNo": 13,
+      "sourcePage": 2,
+      "moduleId": "analytic",
+      "knowledgePointId": "analytic-05",
+      "knowledgePointName": "抛物线",
+      "mappingStatus": "按原题主考点人工初标；复合题可另标关联考点",
+      "answerVerified": true,
+      "manualCheck": false
+    },
+    {
+      "questionId": "ty27-14",
+      "source": "【0267】2027浙江天域名校协作体高三数学学科练习（试卷+答案）",
+      "sourceQuestionNo": 14,
+      "sourcePage": 2,
+      "moduleId": "sequence",
+      "knowledgePointId": "sequence-04",
+      "knowledgePointName": "递推数列",
+      "mappingStatus": "按原题主考点人工初标；复合题可另标关联考点",
+      "answerVerified": true,
+      "manualCheck": false
+    },
+    {
+      "questionId": "ty27-15",
+      "source": "【0267】2027浙江天域名校协作体高三数学学科练习（试卷+答案）",
+      "sourceQuestionNo": 15,
+      "sourcePage": 3,
+      "moduleId": "trig",
+      "knowledgePointId": "trig-05",
+      "knowledgePointName": "正弦定理与余弦定理",
+      "mappingStatus": "按原题主考点人工初标；复合题可另标关联考点",
+      "answerVerified": false,
+      "manualCheck": true
+    },
+    {
+      "questionId": "ty27-16",
+      "source": "【0267】2027浙江天域名校协作体高三数学学科练习（试卷+答案）",
+      "sourceQuestionNo": 16,
+      "sourcePage": 3,
+      "moduleId": "solid",
+      "knowledgePointId": "solid-05",
+      "knowledgePointName": "多面体体积与表面积",
+      "mappingStatus": "按原题主考点人工初标；复合题可另标关联考点",
+      "answerVerified": false,
+      "manualCheck": true
+    },
+    {
+      "questionId": "ty27-17",
+      "source": "【0267】2027浙江天域名校协作体高三数学学科练习（试卷+答案）",
+      "sourceQuestionNo": 17,
+      "sourcePage": 3,
+      "moduleId": "derivative",
+      "knowledgePointId": "derivative-05",
+      "knowledgePointName": "零点与不等式证明",
+      "mappingStatus": "按原题主考点人工初标；复合题可另标关联考点",
+      "answerVerified": false,
+      "manualCheck": true
+    },
+    {
+      "questionId": "ty27-18",
+      "source": "【0267】2027浙江天域名校协作体高三数学学科练习（试卷+答案）",
+      "sourceQuestionNo": 18,
+      "sourcePage": 4,
+      "moduleId": "analytic",
+      "knowledgePointId": "analytic-07",
+      "knowledgePointName": "轨迹与定点定值",
+      "mappingStatus": "按原题主考点人工初标；复合题可另标关联考点",
+      "answerVerified": false,
+      "manualCheck": true
+    },
+    {
+      "questionId": "ty27-19",
+      "source": "【0267】2027浙江天域名校协作体高三数学学科练习（试卷+答案）",
+      "sourceQuestionNo": 19,
+      "sourcePage": 4,
+      "moduleId": "probability",
+      "knowledgePointId": "probability-05",
+      "knowledgePointName": "数学期望与方差",
+      "mappingStatus": "按原题主考点人工初标；复合题可另标关联考点",
+      "answerVerified": false,
+      "manualCheck": true
+    },
+    {
+      "questionId": "hb25-01",
+      "source": "2025年普通高等学校招生全国统一考试数学（新课标Ⅰ卷；河北适用）",
+      "sourceQuestionNo": 1,
+      "sourceYear": 2025,
+      "sourceUrl": "https://yogor.cn/wp-content/uploads/2025/06/2025%E5%B9%B4%E6%96%B0%E9%AB%98%E8%80%83%E4%B8%80%E5%8D%B7%E6%95%B0%E5%AD%A6%E5%90%AB%E8%A7%A3%E6%9E%901.pdf",
+      "moduleId": "complex",
+      "knowledgePointId": "complex-01",
+      "knowledgePointName": "复数的代数运算",
+      "mappingStatus": "按真题主考点人工映射",
+      "answerVerified": true
+    },
+    {
+      "questionId": "hb25-02",
+      "source": "2025年普通高等学校招生全国统一考试数学（新课标Ⅰ卷；河北适用）",
+      "sourceQuestionNo": 2,
+      "sourceYear": 2025,
+      "sourceUrl": "https://yogor.cn/wp-content/uploads/2025/06/2025%E5%B9%B4%E6%96%B0%E9%AB%98%E8%80%83%E4%B8%80%E5%8D%B7%E6%95%B0%E5%AD%A6%E5%90%AB%E8%A7%A3%E6%9E%901.pdf",
+      "moduleId": "sets-logic",
+      "knowledgePointId": "sets-logic-02",
+      "knowledgePointName": "补集与区间",
+      "mappingStatus": "按真题主考点人工映射",
+      "answerVerified": true
+    },
+    {
+      "questionId": "hb25-03",
+      "source": "2025年普通高等学校招生全国统一考试数学（新课标Ⅰ卷；河北适用）",
+      "sourceQuestionNo": 3,
+      "sourceYear": 2025,
+      "sourceUrl": "https://yogor.cn/wp-content/uploads/2025/06/2025%E5%B9%B4%E6%96%B0%E9%AB%98%E8%80%83%E4%B8%80%E5%8D%B7%E6%95%B0%E5%AD%A6%E5%90%AB%E8%A7%A3%E6%9E%901.pdf",
+      "moduleId": "analytic",
+      "knowledgePointId": "analytic-04",
+      "knowledgePointName": "双曲线",
+      "mappingStatus": "按真题主考点人工映射",
+      "answerVerified": true
+    },
+    {
+      "questionId": "hb25-04",
+      "source": "2025年普通高等学校招生全国统一考试数学（新课标Ⅰ卷；河北适用）",
+      "sourceQuestionNo": 4,
+      "sourceYear": 2025,
+      "sourceUrl": "https://yogor.cn/wp-content/uploads/2025/06/2025%E5%B9%B4%E6%96%B0%E9%AB%98%E8%80%83%E4%B8%80%E5%8D%B7%E6%95%B0%E5%AD%A6%E5%90%AB%E8%A7%A3%E6%9E%901.pdf",
+      "moduleId": "trig",
+      "knowledgePointId": "trig-04",
+      "knowledgePointName": "三角函数图像与性质",
+      "mappingStatus": "按真题主考点人工映射",
+      "answerVerified": true
+    },
+    {
+      "questionId": "hb25-05",
+      "source": "2025年普通高等学校招生全国统一考试数学（新课标Ⅰ卷；河北适用）",
+      "sourceQuestionNo": 5,
+      "sourceYear": 2025,
+      "sourceUrl": "https://yogor.cn/wp-content/uploads/2025/06/2025%E5%B9%B4%E6%96%B0%E9%AB%98%E8%80%83%E4%B8%80%E5%8D%B7%E6%95%B0%E5%AD%A6%E5%90%AB%E8%A7%A3%E6%9E%901.pdf",
+      "moduleId": "functions",
+      "knowledgePointId": "functions-04",
+      "knowledgePointName": "周期性与对称性",
+      "mappingStatus": "按真题主考点人工映射",
+      "answerVerified": true
+    }
+  ],
+  "newHebeiTrueQuestionCount": 5
 }

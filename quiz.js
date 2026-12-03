@@ -156,17 +156,35 @@ window.Quiz = (function () {
         optionsDiv.innerHTML = '';
         inputArea.innerHTML = '';
 
-        if (q.type === '选择题') {
-            q.options.forEach(opt => {
+        if (q.type === '选择题' || q.type === '多选题') {
+            q.options.forEach((opt, index) => {
                 const btn = document.createElement('button');
                 btn.textContent = opt;
                 btn.addEventListener('click', () => {
-                    Array.from(optionsDiv.children).forEach(c => c.classList.remove('selected'));
-                    btn.classList.add('selected');
-                    inputArea.setAttribute('data-user-answer', opt);
+                    if (q.type === '多选题') {
+                        btn.classList.toggle('selected');
+                        const selected = Array.from(optionsDiv.children)
+                            .map((node, i) => node.classList.contains('selected') ? String.fromCharCode(65 + i) : null)
+                            .filter(Boolean).sort().join('');
+                        inputArea.setAttribute('data-user-answer', selected);
+                    } else {
+                        Array.from(optionsDiv.children).forEach(c => c.classList.remove('selected'));
+                        btn.classList.add('selected');
+                        inputArea.setAttribute('data-user-answer', opt);
+                    }
                 });
                 optionsDiv.appendChild(btn);
             });
+        } else if (q.type === '解答题' && q.manualCheck) {
+            const note = document.createElement('p');
+            note.textContent = '请在纸上完成完整解答。本题不进行自动判分，完成后点击“完成自评”并打开原卷参考答案核对。';
+            inputArea.appendChild(note);
+            const link = document.createElement('a');
+            link.href = q.sourcePdfPath || 'papers/0267-浙江天域名校协作体高三数学练习-试卷答案.pdf';
+            link.target = '_blank';
+            link.rel = 'noopener';
+            link.textContent = '打开原卷与参考答案 PDF';
+            inputArea.appendChild(link);
         } else {
             const input = document.createElement('input');
             input.type = 'text';
@@ -178,6 +196,7 @@ window.Quiz = (function () {
         feedback.textContent = '';
         feedback.className = '';
 
+        document.getElementById('submit-answer').textContent = q.manualCheck ? '完成自评' : '提交答案';
         document.getElementById('submit-answer').style.display = 'inline-block';
         document.getElementById('quiz-actions').style.display = 'none';
     }
@@ -200,12 +219,26 @@ window.Quiz = (function () {
             if (input) userAnswer = input.value.trim();
         }
 
+        if (q.type === '解答题' && q.manualCheck) {
+            const feedback = fromWrongMode ? document.getElementById('wrong-feedback') : document.getElementById('quiz-feedback');
+            feedback.textContent = '本题为解答题，不自动判分。请打开原卷参考答案，按关键步骤、推理与结论完成自评。';
+            feedback.className = '';
+            if (fromWrongMode) {
+                document.getElementById('wrong-actions').style.display = 'inline-block';
+            } else {
+                document.getElementById('quiz-actions').style.display = 'inline-block';
+                document.getElementById('submit-answer').style.display = 'none';
+            }
+            return;
+        }
         if (!userAnswer) {
             alert('请先选择或填写答案');
             return;
         }
 
-        const isCorrect = compareAnswer(currentAnswer, userAnswer);
+        const isCorrect = q.answerFormat === 'letters'
+            ? String(currentAnswer).toUpperCase().split('').sort().join('') === String(userAnswer).toUpperCase().split('').sort().join('')
+            : compareAnswer(currentAnswer, userAnswer);
         const feedback = fromWrongMode
             ? document.getElementById('wrong-feedback')
             : document.getElementById('quiz-feedback');
@@ -403,17 +436,35 @@ window.Quiz = (function () {
         feedback.textContent = '';
         feedback.className = '';
 
-        if (q.type === '选择题') {
-            q.options.forEach(opt => {
+        if (q.type === '选择题' || q.type === '多选题') {
+            q.options.forEach((opt, index) => {
                 const btn = document.createElement('button');
                 btn.textContent = opt;
                 btn.addEventListener('click', () => {
-                    Array.from(optDiv.children).forEach(c => c.classList.remove('selected'));
-                    btn.classList.add('selected');
-                    inputArea.setAttribute('data-user-answer', opt);
+                    if (q.type === '多选题') {
+                        btn.classList.toggle('selected');
+                        const selected = Array.from(optDiv.children)
+                            .map((node, i) => node.classList.contains('selected') ? String.fromCharCode(65 + i) : null)
+                            .filter(Boolean).sort().join('');
+                        inputArea.setAttribute('data-user-answer', selected);
+                    } else {
+                        Array.from(optDiv.children).forEach(c => c.classList.remove('selected'));
+                        btn.classList.add('selected');
+                        inputArea.setAttribute('data-user-answer', opt);
+                    }
                 });
                 optDiv.appendChild(btn);
             });
+        } else if (q.type === '解答题' && q.manualCheck) {
+            const note = document.createElement('p');
+            note.textContent = '请在纸上完成完整解答。本题不进行自动判分，完成后点击“完成自评”并打开原卷参考答案核对。';
+            inputArea.appendChild(note);
+            const link = document.createElement('a');
+            link.href = q.sourcePdfPath || 'papers/0267-浙江天域名校协作体高三数学练习-试卷答案.pdf';
+            link.target = '_blank';
+            link.rel = 'noopener';
+            link.textContent = '打开原卷与参考答案 PDF';
+            inputArea.appendChild(link);
         } else {
             const input = document.createElement('input');
             input.type = 'text';

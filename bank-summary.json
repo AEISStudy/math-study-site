@@ -1,8 +1,8 @@
 {
-  "version": "bank-v2.4-knowledge-mapped",
+  "version": "bank-v3.0-10-uploaded-papers-topic-index",
   "created": "2026-12-03",
   "examTarget": "2027年河北高考数学（新高考Ⅰ卷）",
-  "directPracticeQuestionCount": 133,
+  "directPracticeQuestionCount": 175,
   "directPracticeBreakdown": {
     "legacySeedQuestions": 20,
     "newOriginalQuestions": 113
@@ -45,5 +45,23 @@
   "directPracticeTypeCounts": {
     "选择题": 121,
     "填空题": 12
-  }
+  },
+  "questionCount": 175,
+  "addedFromUploadedPaper": 37,
+  "interactiveAutoGradedAdded": 32,
+  "manualSelfCheckAdded": 5,
+  "note": "新增18道可练题来自用户上传的浙江天域名校协作体模拟练习；第6题题干公式识别存疑，暂列待核，不进入互动题库。多选题支持多选；解答题人工自评。 已新增2025新课标Ⅰ卷（河北适用）5道可判分真题；其余年份仍需逐卷拆题。",
+  "pendingReviewFromUploadedPaper": 1,
+  "addedHebeiApplicableTrueQuestions": 5,
+  "sourceCatalogCount": 452,
+  "uploadedMathPdfCount": 10,
+  "sourceCatalogStatus": "10份上传PDF建立452条题源索引；本次新增19道已转换可交互题，仍有大量题源待OCR/核验",
+  "interactiveQuestionCount": 175,
+  "noteV3": "本次从100道预测选择题与110分保命200题中，提取并转换19道题进入网站交互题库；单选按选项判分，多选按选项字母判分。题干/选项保留上传来源与题号，公式排版仍需人工抽检。",
+  "topicGroupMappedCount": 397,
+  "specificKnowledgePointMappedCount": 335,
+  "topicGroupOnlyCount": 62,
+  "needsTopicReviewCount": 55,
+  "questionTextExtractCount": 400,
+  "noteV4": "目前总可交互题为175道（原156+新增19）。这不是全部上传资料题量；扫描版试卷仍待OCR逐题核对。"
 }

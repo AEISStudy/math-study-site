@@ -56,8 +56,8 @@
       if (kind === "exam" && is200) return false;
       if (!term) return true;
       return [
-        q.id, q.title, q.topic, (q.tags || []).join(" "),
-        q.source, q.questionNo, q.answerKey
+        q.id, q.title, q.topic, q.knowledgePointName, (q.tags || []).join(" "),
+        q.source, q.questionNo, q.answerKey, q.knowledgePointName
       ].join(" ").toLowerCase().includes(term);
     });
   }
@@ -80,12 +80,16 @@
       return;
     }
     host.innerHTML = visible.map(q => {
-      const tags = (q.tags || [q.topic]).filter(Boolean).map(esc).join(" · ");
+      const tags = [q.knowledgePointName, q.topic, ...(q.tags || [])].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).map(esc).join(" · ");
       const answer = q.answerKey ? `答案索引：${esc(q.answerKey)}` : "答案请在对应试卷解析中核对";
+      const snippet = q.questionTextExtract && q.textDisplayApproved === true ? `<p class="source-extract">${esc(q.questionTextExtract.slice(0, 260))}${q.questionTextExtract.length > 260 ? "…" : ""}</p>` : "";
+      const status = q.playableStatus ? `<small class="source-review-status">${esc(q.playableStatus)}</small>` : "";
       return `<article class="source-row">
         <div class="source-row-head"><strong>${esc(q.title)}</strong><span>${esc(q.section || "题源")}</span></div>
         <p>${tags || "综合题 / 待核验分类"}</p>
+        ${snippet}
         <small>${esc(q.source || "")} · 原题页 ${esc(q.sourcePage ?? "—")} · ${answer}</small>
+        ${status}
       </article>`;
     }).join("");
   }
