@@ -423,3 +423,23 @@ footer{text-align:center;padding:20px 16px;font-size:12px;color:#a18d98;margin-t
 @media(max-width:540px){.plan-hero{display:block}.plan-progress-ring{margin:20px 0 0;width:86px;height:86px;flex-basis:86px}.plan-hero-meta{gap:10px 14px}.plan-hero-meta strong{font-size:16px}.section-heading{display:block}.plan-status,.total-time{display:inline-block;margin-top:12px}.today-heading .day-selector{margin-top:14px}.today-summary{gap:7px}.today-summary>div{padding:12px 5px}.today-summary strong{font-size:17px}.today-summary span{font-size:10px}.timeline-head{display:block}.timeline-head span{display:block;margin-top:7px}.routine-grid{gap:8px}.routine-item{padding:13px}.routine-item strong{font-size:13px}#page-dashboard .card{padding:18px}}
 
 .topic-report-wrap{overflow-x:auto}#stat-by-topic{min-width:560px}#stat-by-topic td:first-child{text-align:left;min-width:260px}
+
+/* V2.5 · explicit daily learning tasks linked to knowledge points */
+.task-topic-card{align-items:flex-start!important;background:#fffdfd!important;border-color:#ead9e4!important}
+.task-topic-content{flex:1;min-width:0}
+.task-goal{padding:10px 12px;background:#fbf3f8;border-radius:10px;color:#76566b!important}
+.task-checklist{display:grid;gap:9px;margin:13px 0}
+.task-checklist label{display:flex;align-items:flex-start;gap:9px;padding:10px 12px;background:#fff;border:1px solid #f0e4eb;border-radius:10px;color:#786675;font-size:13px;line-height:1.55;cursor:pointer}
+.task-checklist input{margin-top:3px;accent-color:#b77e9c;flex:0 0 auto}
+.task-bank-note{font-size:12px!important;padding:9px 11px;border-left:3px solid #d7a9c1;background:#fff9fc}
+.task-status{font-size:12px!important;color:#9a7b8e!important}
+.task-practice-button{margin-top:5px;padding:10px 15px;border:0;border-radius:10px;background:#8d6680;color:#fff;font-weight:600;cursor:pointer}
+.task-practice-button:disabled{background:#ddd2da;color:#8e8490;cursor:not-allowed}
+
+.plan-phases{margin-top:18px}
+.phase-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.phase-card{padding:17px;border:1px solid #efdfE8;border-radius:15px;background:linear-gradient(145deg,#fff,#fff8fb)}
+.phase-card span{font-size:11px;color:#b0849c;font-weight:700}
+.phase-card h4{margin:9px 0 7px;color:#6f5265;font-size:15px}
+.phase-card p{margin:0;color:#9b8794;font-size:12px;line-height:1.7}
+@media(max-width:700px){.phase-grid{grid-template-columns:1fr}}

@@ -72,13 +72,23 @@
     if(!topics.length){list.innerHTML='<p class="muted">知识点目录读取失败或没有分配内容。</p>';return;}
     list.innerHTML=topics.map((t,i)=>{
       const qn=mapCountByTopic[t.id]||0, mastery=topicMastery(t.id);
-      return `<article class="today-topic">
+      const minutes=topics.length===2?75:150;
+      const mappedTarget=qn?`先完成全部 ${qn} 道已关联题，再把剩余练习时间用于教材例题与变式；当前题库不足以达到全天目标。`:'当前没有关联练习题。先完成教材例题与笔记整理，此知识点需要补充题库后再做专项检测。';
+      return `<article class="today-topic task-topic-card">
         <span class="topic-index">${String(i+1).padStart(2,'0')}</span>
-        <div>
-          <div class="topic-module">${escapeHtml(t.module)}</div>
+        <div class="task-topic-content">
+          <div class="topic-module">${escapeHtml(t.module)} · 今日任务 ${i+1}</div>
           <strong>${escapeHtml(t.name)}</strong>
-          <p>${qn?`当前映射 ${qn} 道可交互题；全日目标 25–35 题，题量仍需扩充。`:'题库暂无该子知识点的直接练习题，需补题后才能完成专项检测。' } ${escapeHtml(mastery.detail)}</p>
-          <p><b>复习步骤：</b>概念公式回忆 → 代表例题 → 对应题独立练习 → 闭卷检测。</p>
+          <p class="task-goal"><b>本知识点目标：</b>能准确说出核心概念、公式/性质及适用条件，并能独立完成基础题。</p>
+          <div class="task-checklist">
+            <label><input type="checkbox" data-task-check="${escapeHtml(t.id)}-learn"> <span><b>学习与理解</b>：阅读教材对应内容，整理定义、公式、性质和易错条件。</span></label>
+            <label><input type="checkbox" data-task-check="${escapeHtml(t.id)}-example"> <span><b>例题讲解</b>：完成 2–3 道例题，写出每一步依据，不只抄答案。</span></label>
+            <label><input type="checkbox" data-task-check="${escapeHtml(t.id)}-practice"> <span><b>独立练习</b>：完成该知识点已关联的题目，并订正每道错题。</span></label>
+            <label><input type="checkbox" data-task-check="${escapeHtml(t.id)}-test"> <span><b>闭卷检测</b>：不看笔记复述要点，再完成 3 道自测题或变式题。</span></label>
+          </div>
+          <p class="task-bank-note">${mappedTarget}</p>
+          <p class="task-status">当前关联题：${qn} 道 · ${escapeHtml(mastery.detail)}</p>
+          <button class="task-practice-button" data-practice-topic="${escapeHtml(t.id)}" ${qn?'':'disabled'}>练习本知识点题目</button>
         </div>
       </article>`;
     }).join('');
@@ -108,6 +118,28 @@
     schedule=makeSchedule(topicItems);
     renderDay(saved);updateProgress();
     select.addEventListener('change',()=>{const day=selectedDay();localStorage.setItem(SELECT_KEY,String(day));renderDay(day);});
+    // Daily task checklist is stored by day + knowledge point, and remains separate from quiz mastery.
+    const TASK_KEY='gaokao_math_daily_task_checks_v1';
+    const taskState=()=>safeRead(TASK_KEY,{});
+    listTaskEvents();
+    function listTaskEvents(){
+      const state=taskState();
+      document.querySelectorAll('[data-task-check]').forEach(box=>{
+        box.checked=!!state[`${selectedDay()}::${box.dataset.taskCheck}`];
+        box.addEventListener('change',()=>{
+          const next=taskState(),key=`${selectedDay()}::${box.dataset.taskCheck}`;
+          if(box.checked)next[key]=true;else delete next[key];
+          localStorage.setItem(TASK_KEY,JSON.stringify(next));
+        });
+      });
+      document.querySelectorAll('[data-practice-topic]').forEach(btn=>btn.addEventListener('click',()=>{
+        const id=btn.dataset.practiceTopic;
+        if(window.switchPage)window.switchPage('quiz');
+        if(window.Quiz&&window.Quiz.startTopicQuiz)window.Quiz.startTopicQuiz([id]);
+      }));
+    }
+    const originalRenderDay=renderDay;
+    renderDay=function(day){originalRenderDay(day);listTaskEvents();};
     $('mark-today-complete').addEventListener('click',()=>{
       const day=selectedDay(),done=readDone(),idx=done.indexOf(day);
       if(idx>=0)done.splice(idx,1);else done.push(day);
