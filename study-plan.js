@@ -126,17 +126,34 @@
       const state=taskState();
       document.querySelectorAll('[data-task-check]').forEach(box=>{
         box.checked=!!state[`${selectedDay()}::${box.dataset.taskCheck}`];
-        box.addEventListener('change',()=>{
+      });
+      // Delegated listeners survive task-card re-rendering and prevent dead buttons.
+      if(!document.body.dataset.studyPlanDelegated){
+        document.body.dataset.studyPlanDelegated='1';
+        document.body.addEventListener('change',event=>{
+          const box=event.target.closest('[data-task-check]');
+          if(!box)return;
           const next=taskState(),key=`${selectedDay()}::${box.dataset.taskCheck}`;
           if(box.checked)next[key]=true;else delete next[key];
           localStorage.setItem(TASK_KEY,JSON.stringify(next));
         });
-      });
-      document.querySelectorAll('[data-practice-topic]').forEach(btn=>btn.addEventListener('click',()=>{
-        const id=btn.dataset.practiceTopic;
-        if(window.switchPage)window.switchPage('quiz');
-        if(window.Quiz&&window.Quiz.startTopicQuiz)window.Quiz.startTopicQuiz([id]);
-      }));
+        document.body.addEventListener('click',event=>{
+          const btn=event.target.closest('[data-practice-topic]');
+          if(!btn)return;
+          const id=btn.dataset.practiceTopic;
+          if(!id){alert('该知识点没有有效编号，请刷新后重试。');return;}
+          if(typeof window.switchPage==='function')window.switchPage('quiz');
+          if(window.Quiz&&typeof window.Quiz.startTopicQuiz==='function'){
+            window.Quiz.startTopicQuiz([id]).then(ok=>{
+              if(!ok) console.warn('No playable questions for topic:',id);
+            }).catch(err=>{
+              console.error(err);alert('进入专项练习失败，请刷新页面后重试。');
+            });
+          }else{
+            alert('题库练习模块尚未加载，请刷新页面后重试。');
+          }
+        });
+      }
     }
     const originalRenderDay=renderDay;
     renderDay=function(day){originalRenderDay(day);listTaskEvents();};
@@ -147,10 +164,14 @@
     });
     $('start-today-quiz').addEventListener('click',()=>{
       const topics=schedule[selectedDay()-1]||[];
-      const ids=topics.map(t=>t.id);
-      if(window.switchPage)window.switchPage('quiz');
-      if(window.Quiz&&typeof window.Quiz.startTopicQuiz==='function')window.Quiz.startTopicQuiz(ids);
-      else alert('题库练习模块尚未加载，请刷新页面后再试。');
+      const ids=topics.map(t=>t.id).filter(Boolean);
+      if(!ids.length){alert('今天没有分配有效知识点，请先选择学习日。');return;}
+      if(typeof window.switchPage==='function')window.switchPage('quiz');
+      if(window.Quiz&&typeof window.Quiz.startTopicQuiz==='function'){
+        window.Quiz.startTopicQuiz(ids).catch(err=>{
+          console.error(err);alert('今日专项练习启动失败，请刷新页面后重试。');
+        });
+      }else alert('题库练习模块尚未加载，请刷新页面后重试。');
     });
   }
   window.StudyPlan = {

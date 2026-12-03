@@ -60,6 +60,9 @@ function switchPage(pageName) {
     }
 }
 
+// Explicitly expose navigation for daily-plan and quiz entry buttons.
+window.switchPage = switchPage;
+
 // 初始化高考日期和倒计时
 function initExamDate() {
     const examDateInput = document.getElementById('exam-date');
