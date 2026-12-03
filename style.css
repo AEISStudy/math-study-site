@@ -476,3 +476,36 @@ footer{text-align:center;padding:20px 16px;font-size:12px;color:#a18d98;margin-t
 .extra-study-rhythm{padding:16px 20px!important;border-radius:17px!important;background:#fffdfd;border:1px solid #f0e2e9}.extra-study-rhythm summary{cursor:pointer;color:#91788b;font-size:13px;font-weight:650}.extra-study-rhythm .routine-grid{margin-top:14px}
 @media(max-width:700px){.countdown-hero{padding:20px;grid-template-columns:1fr auto}.countdown-number{padding-right:0}.roadmap-graphic{align-items:stretch;gap:5px}.roadmap-step{padding:10px 8px;flex-direction:column;align-items:flex-start;gap:7px}.roadmap-icon{width:30px;height:30px;flex-basis:30px;border-radius:9px}.roadmap-step strong{font-size:11px;white-space:normal}.roadmap-step span{font-size:10px}.roadmap-connector{width:9px;flex-basis:9px;align-self:center}.compact-overview .section-heading{display:flex}.plan-bottom-line{padding:10px 0}.plan-mini-stat strong{font-size:17px}.plan-mini-stat span{font-size:10px}}
 @media(max-width:420px){.countdown-hero{padding:17px}.countdown-number strong{font-size:54px}.compact-plan-hero{padding:16px!important}.compact-plan-hero .plan-progress-ring{width:68px;height:68px;flex-basis:68px}.compact-plan-hero .ring-number{font-size:18px}.compact-overview.card{padding:16px!important}.plan-status{font-size:10px;padding:6px 9px}.roadmap-step{padding:8px 6px}.roadmap-icon{font-size:10px}.plan-mini-stat strong{font-size:15px}}
+
+
+/* V3.2 · Full-screen topic practice flow */
+.practice-screen[hidden]{display:none!important}
+.practice-screen:not([hidden]){
+  position:fixed!important;inset:0!important;z-index:9999!important;
+  display:block!important;overflow-y:auto!important;
+  background:#fffafd!important;padding:clamp(18px,4vw,48px)!important;
+  box-sizing:border-box!important;
+}
+.practice-screen-header{
+  max-width:900px;margin:0 auto 22px;display:grid;
+  grid-template-columns:auto 1fr;gap:18px;align-items:start;
+  padding-bottom:18px;border-bottom:1px solid #f0e2e9;
+}
+.practice-back-button{background:#f7edf3;border:1px solid #ead8e3;color:#855f77}
+.practice-screen-header h2{margin:4px 0 8px}
+.practice-screen-header p{margin:0;color:#9a7c8e}
+.practice-question-card{max-width:900px;margin:0 auto 30px!important}
+.practice-screen #quiz-question{font-size:clamp(17px,2.2vw,22px);line-height:1.8;margin:18px 0}
+.practice-screen #quiz-options{display:grid;gap:10px}
+.practice-screen #quiz-options button{text-align:left;white-space:normal;line-height:1.6}
+.practice-screen #quiz-feedback{line-height:1.8;margin:16px 0}
+@media(max-width:600px){
+  .practice-screen:not([hidden]){padding:14px!important}
+  .practice-screen-header{grid-template-columns:1fr;gap:12px}
+  .practice-question-card{padding:15px!important}
+}
+
+.task-checklist-heading{margin:0 0 8px;color:#9a7b8e;font-size:12px;font-weight:700}
+.task-practice-button{min-height:42px}
+.task-practice-button:not(:disabled){background:linear-gradient(120deg,#bd89a5,#a88bc7)}
+.practice-screen-header .practice-back-button{min-width:160px}

@@ -6,11 +6,15 @@ window.Quiz = (function () {
     let currentQuestion = null;
     let currentAnswer = null;  // 当前题的正确答案
     let currentIsWrongMode = false; // 区分普通练习和错题复习
+    let currentPracticeTopicIds = [];
+    let practiceReturnPage = 'dashboard';
 
     document.addEventListener('DOMContentLoaded', () => {
         loadQuestions();
         initQuizEvents();
         initWrongEvents();
+        const backBtn = document.getElementById('practice-back');
+        if (backBtn) backBtn.addEventListener('click', closePracticeScreen);
     });
 
     // 载入题库（读取 questions.json）
@@ -68,6 +72,8 @@ window.Quiz = (function () {
 
     // 被首页“快速开始”调用
     function startQuickQuiz() {
+        practiceReturnPage = 'dashboard';
+        currentPracticeTopicIds = [];
         const all = AppState.questions || [];
         let selected = [];
         if (all.length <= 10) {
@@ -85,6 +91,8 @@ window.Quiz = (function () {
 
     // Start a knowledge-point-aligned practice set (question records carry knowledgePointId).
     async function startTopicQuiz(topicIds) {
+        practiceReturnPage = 'dashboard';
+        currentPracticeTopicIds = Array.from(new Set(topicIds || []));
         let all = AppState.questions || [];
         if (!all.length) {
             try {
@@ -108,6 +116,8 @@ window.Quiz = (function () {
     }
 
     function startQuiz(mod, type, diff) {
+        practiceReturnPage = 'quiz';
+        currentPracticeTopicIds = [];
         const all = AppState.questions || [];
         let filtered = all;
         if (mod) filtered = filtered.filter(q => q.module === mod);
@@ -129,18 +139,40 @@ window.Quiz = (function () {
         currentQuestions = questions;
         currentIndex = 0;
         currentIsWrongMode = false;
-        document.getElementById('quiz-area').style.display = 'block';
+        const screen = document.getElementById('practice-screen');
+        const area = document.getElementById('quiz-area');
+        if (screen) screen.hidden = false;
+        if (area) area.style.display = 'block';
+        document.body.classList.add('practice-mode');
+        const title = document.getElementById('practice-screen-title');
+        const subtitle = document.getElementById('practice-screen-subtitle');
+        if (title) title.textContent = currentPracticeTopicIds.length ? '知识点专项练习' : '数学练习';
+        if (subtitle) subtitle.textContent = currentPracticeTopicIds.length
+            ? `本次包含 ${currentQuestions.length} 道当前知识点题目`
+            : `本次练习 ${currentQuestions.length} 道题`;
         showQuestion();
         updateQuizStatus();
     }
 
+    function closePracticeScreen() {
+        const screen = document.getElementById('practice-screen');
+        if (screen) screen.hidden = true;
+        document.body.classList.remove('practice-mode');
+        if (typeof window.switchPage === 'function') window.switchPage(practiceReturnPage || 'dashboard');
+    }
+
     function showQuestion() {
         if (currentIndex >= currentQuestions.length) {
-            document.getElementById('quiz-question').innerHTML = '本次练习结束！可以调整筛选条件或查看学习报告。';
+            document.getElementById('quiz-question').textContent = '本次练习已完成。';
             document.getElementById('quiz-options').innerHTML = '';
             document.getElementById('quiz-input-area').innerHTML = '';
             document.getElementById('submit-answer').style.display = 'none';
             document.getElementById('quiz-actions').style.display = 'none';
+            const feedback = document.getElementById('quiz-feedback');
+            if (feedback) feedback.textContent = '本知识点已自动记录完成状态。可以返回学习计划继续下一个知识点。';
+            if (currentPracticeTopicIds.length && window.StudyPlan && typeof window.StudyPlan.markTopicsCompleted === 'function') {
+                window.StudyPlan.markTopicsCompleted(currentPracticeTopicIds);
+            }
             return;
         }
 

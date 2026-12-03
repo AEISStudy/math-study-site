@@ -73,7 +73,7 @@
 
         <section class="today-plan card">
             <div class="section-heading today-heading">
-                <div><p class="eyebrow">TODAY</p><h3>今日学习任务</h3><p class="muted">按知识点学习，练习题与任务一一对应。</p></div>
+                <div><p class="eyebrow">TODAY</p><h3>今日学习任务</h3><p class="muted">点击知识点进入独立练习界面；完成该知识点全部题目后自动记录。</p></div>
                 <div class="day-selector"><label for="plan-day">复习第</label><select id="plan-day" aria-label="选择第一轮复习日"></select><span>天</span></div>
             </div>
             <div class="today-summary">
@@ -82,7 +82,6 @@
                 <div><strong id="today-question-target">按难度安排</strong><span>对应练习</span></div>
             </div>
             <div id="today-topic-list" class="today-topic-list"><p class="muted">正在读取今日知识点……</p></div>
-            <div class="today-actions"><button id="start-today-quiz" class="primary-action">开始今日专项练习</button><button id="mark-today-complete" class="secondary-action">标记今日完成</button></div>
             <p id="today-completion-note" class="completion-note" aria-live="polite"></p>
         </section>
 
@@ -143,7 +142,19 @@
             <button id="load-quiz">开始练习</button>
         </div>
 
-        <div class="card" id="quiz-area" style="display:none;">
+    </section>
+
+    <!-- 独立专项练习界面：从知识点入口进入后不再显示在页面下方 -->
+    <section id="practice-screen" class="practice-screen" hidden aria-label="专项练习">
+        <header class="practice-screen-header">
+            <button id="practice-back" class="practice-back-button">← 返回学习计划</button>
+            <div>
+                <p class="eyebrow">FOCUSED PRACTICE</p>
+                <h2 id="practice-screen-title">知识点专项练习</h2>
+                <p id="practice-screen-subtitle">按当前知识点完成练习</p>
+            </div>
+        </header>
+        <div class="card practice-question-card" id="quiz-area" style="display:none;">
             <div id="quiz-status">
                 <span id="quiz-progress"></span>
                 <span id="quiz-score"></span>
