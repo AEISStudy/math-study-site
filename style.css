@@ -443,3 +443,36 @@ footer{text-align:center;padding:20px 16px;font-size:12px;color:#a18d98;margin-t
 .phase-card h4{margin:9px 0 7px;color:#6f5265;font-size:15px}
 .phase-card p{margin:0;color:#9b8794;font-size:12px;line-height:1.7}
 @media(max-width:700px){.phase-grid{grid-template-columns:1fr}}
+
+/* V2.6 · page flow: overall plan first, today's tasks immediately after */
+#page-dashboard{display:flex;flex-direction:column;gap:16px}
+.plan-hero{padding:24px 28px}
+.plan-overview.card{padding:22px 24px}
+.overview-metrics{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.metric{min-width:0;padding:14px}
+.metric strong{display:block!important;white-space:normal;font-size:23px;line-height:1.25}
+.metric strong em{display:inline;font-size:12px}
+.metric small{display:block!important;line-height:1.45}
+.plan-timeline{margin-top:16px;padding-top:15px}
+.plan-timeline .timeline-track{height:7px;margin:11px 0 8px}
+.today-plan.card{order:2}
+.plan-phases.card,.plan-method.card{padding:21px 24px}
+.today-topic-list{gap:12px}
+.task-topic-card{padding:18px!important}
+@media(max-width:800px){.overview-metrics{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:540px){.plan-hero{padding:19px}.plan-overview.card,.plan-phases.card,.plan-method.card{padding:17px!important}.metric{padding:12px}.metric strong{font-size:20px}}
+
+/* V2.7 · calm, visual dashboard; countdown always leads */
+#page-dashboard{gap:14px;max-width:1100px;margin-inline:auto}
+.countdown-hero{position:relative;display:grid;grid-template-columns:1fr auto;align-items:center;gap:16px;padding:24px 30px;border-radius:24px;background:linear-gradient(115deg,#f8e9f0,#eee8f8);border:1px solid #ead9e6;overflow:hidden}
+.countdown-hero:after{content:"";position:absolute;width:190px;height:190px;border:1px solid #ffffff80;border-radius:50%;right:90px;top:-92px;box-shadow:0 0 0 22px #ffffff22,0 0 0 44px #ffffff18;pointer-events:none}
+.countdown-copy,.countdown-number{position:relative;z-index:1}.countdown-copy .eyebrow{margin-bottom:5px}.countdown-copy h2{margin:0;color:#5b4556;font-size:clamp(20px,2.4vw,29px);letter-spacing:-.03em}.countdown-copy p:last-child{margin:7px 0 0;color:#91788b;font-size:13px}
+.countdown-number{display:flex;align-items:baseline;gap:8px;padding-right:12px}.countdown-number strong{font-size:clamp(48px,7vw,76px);line-height:1;font-weight:800;letter-spacing:-.07em;color:#9b6d8a;font-variant-numeric:tabular-nums}.countdown-number span{font-size:17px;color:#9b6d8a;font-weight:700}
+.exam-date-settings{grid-column:1/-1;position:relative;z-index:2;margin-top:0;color:#967e90;font-size:12px}.exam-date-settings summary{cursor:pointer;list-style:none;display:inline-block;padding:6px 10px;border-radius:999px;background:#ffffff75}.exam-date-settings summary::-webkit-details-marker{display:none}.exam-date-settings label{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:8px 0 0}.exam-date-settings input{padding:7px 9px;font-size:12px}.exam-date-settings button{padding:7px 10px;font-size:12px}
+.compact-plan-hero{padding:18px 24px!important;border-radius:20px;box-shadow:none!important}.compact-plan-hero .hero-subtitle{margin:7px 0 0;font-size:13px}.compact-plan-hero .plan-progress-ring{width:82px;height:82px;flex-basis:82px}.compact-plan-hero .plan-progress-ring:before{inset:7px}.compact-plan-hero .ring-number{font-size:21px}
+.compact-overview.card{padding:20px 22px!important}.compact-overview .section-heading{align-items:center;margin-bottom:14px}.compact-overview .section-heading h3{font-size:19px}.compact-overview .section-heading .eyebrow{margin-bottom:4px}.roadmap-graphic{display:flex;align-items:center;gap:9px;padding:12px 0 17px}.roadmap-step{display:flex;align-items:center;gap:11px;flex:1;min-width:0;padding:14px 15px;border-radius:15px;background:#fbf5f9;border:1px solid #f0e2eb}.roadmap-icon{width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;border-radius:12px;background:#eedde8;color:#966b87;font-size:12px;font-weight:800}.step-two .roadmap-icon{background:#e8e1f2;color:#8976ad}.step-three .roadmap-icon{background:#e4eee8;color:#779b88}.roadmap-step strong,.roadmap-step span{display:block}.roadmap-step strong{font-size:13px;color:#6e5365;white-space:nowrap}.roadmap-step span{margin-top:4px;font-size:11px;color:#a28b98}.roadmap-connector{width:22px;height:2px;flex:0 0 22px;background:#e8d8e2;border-radius:4px}
+.plan-bottom-line{display:flex;gap:0;border-top:1px solid #f1e5eb;border-bottom:1px solid #f1e5eb;padding:12px 0}.plan-mini-stat{flex:1;text-align:center;border-right:1px solid #f1e5eb}.plan-mini-stat:last-child{border-right:0}.plan-mini-stat strong{display:block;color:#76556a;font-size:20px;line-height:1.25;font-weight:800}.plan-mini-stat span{display:block;margin-top:4px;color:#a18a98;font-size:11px}.compact-overview .plan-timeline{margin-top:12px;padding-top:12px}.compact-overview .timeline-track{height:6px;margin:8px 0}.compact-overview .timeline-note{margin-top:6px;font-size:11px}
+.today-plan.card{padding:22px!important}.today-plan .section-heading{margin-bottom:14px}.today-plan .section-heading h3{font-size:20px}.today-summary{margin-bottom:14px}.today-summary>div{padding:12px;background:#faf5f9}.today-summary strong{font-size:18px}.today-summary span{font-size:11px}.today-topic-list{gap:10px}.task-topic-card{padding:15px!important}.task-topic-card .task-checklist label{padding:8px 10px;font-size:12px}.task-topic-card .task-goal{font-size:12px}.today-steps{display:none}
+.extra-study-rhythm{padding:16px 20px!important;border-radius:17px!important;background:#fffdfd;border:1px solid #f0e2e9}.extra-study-rhythm summary{cursor:pointer;color:#91788b;font-size:13px;font-weight:650}.extra-study-rhythm .routine-grid{margin-top:14px}
+@media(max-width:700px){.countdown-hero{padding:20px;grid-template-columns:1fr auto}.countdown-number{padding-right:0}.roadmap-graphic{align-items:stretch;gap:5px}.roadmap-step{padding:10px 8px;flex-direction:column;align-items:flex-start;gap:7px}.roadmap-icon{width:30px;height:30px;flex-basis:30px;border-radius:9px}.roadmap-step strong{font-size:11px;white-space:normal}.roadmap-step span{font-size:10px}.roadmap-connector{width:9px;flex-basis:9px;align-self:center}.compact-overview .section-heading{display:flex}.plan-bottom-line{padding:10px 0}.plan-mini-stat strong{font-size:17px}.plan-mini-stat span{font-size:10px}}
+@media(max-width:420px){.countdown-hero{padding:17px}.countdown-number strong{font-size:54px}.compact-plan-hero{padding:16px!important}.compact-plan-hero .plan-progress-ring{width:68px;height:68px;flex-basis:68px}.compact-plan-hero .ring-number{font-size:18px}.compact-overview.card{padding:16px!important}.plan-status{font-size:10px;padding:6px 9px}.roadmap-step{padding:8px 6px}.roadmap-icon{font-size:10px}.plan-mini-stat strong{font-size:15px}}
