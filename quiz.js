@@ -94,9 +94,9 @@ window.Quiz = (function () {
             alert('没有符合条件的题目，请调整筛选条件或先扩充题库。');
             return;
         }
-        // 简单限制最多 30 题
+        // 每次最多练习30题，但从筛选结果中随机抽取，避免总是只练前30题
         if (filtered.length > 30) {
-            filtered = filtered.slice(0, 30);
+            filtered = filtered.slice().sort(() => Math.random() - 0.5).slice(0, 30);
         }
         prepareQuiz(filtered);
     }
@@ -186,9 +186,10 @@ window.Quiz = (function () {
             ? document.getElementById('wrong-feedback')
             : document.getElementById('quiz-feedback');
 
+        const explanation = q.explanation || q.solution || '请回看本题对应知识点。';
         feedback.textContent = isCorrect
-            ? '回答正确！'
-            : `回答错误，正确答案是：${currentAnswer}。解析：${q.solution || '略'}`;
+            ? `回答正确！解析：${explanation}`
+            : `回答错误，正确答案是：${currentAnswer}。解析：${explanation}`;
         feedback.className = isCorrect ? 'correct' : 'incorrect';
 
         if (!fromWrongMode) {

@@ -66,7 +66,7 @@ function initExamDate() {
     const saveBtn = document.getElementById('save-exam-date');
     const countdownSpan = document.getElementById('countdown');
 
-    const storedDate = localStorage.getItem(LS_KEYS.EXAM_DATE);
+    const storedDate = localStorage.getItem(LS_KEYS.EXAM_DATE) || '2027-06-07';
     if (storedDate) {
         AppState.examDate = storedDate;
         if (examDateInput) examDateInput.value = storedDate;

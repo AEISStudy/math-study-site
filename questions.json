@@ -1,0 +1,2430 @@
+[
+  {
+    "id": "f01",
+    "module": "函数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "函数 f(x)=√(x−1)/(x−3) 的定义域是（根号只作用于 x−1）。",
+    "options": [
+      "[1,3)∪(3,+∞)",
+      "(1,3)∪(3,+∞)",
+      "[1,+∞)",
+      "(−∞,1]∪(3,+∞)"
+    ],
+    "answer": "[1,3)∪(3,+∞)",
+    "hint": "根号内非负，分母不为 0。",
+    "explanation": "x−1≥0 且 x−3≠0，故定义域为 [1,3)∪(3,+∞)。",
+    "sourceType": "原V2基础题",
+    "source": "旧版V2题库",
+    "qualityStatus": "保留作基础题；需在正式发布前再次复核",
+    "knowledgePoint": "函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "f02",
+    "module": "函数",
+    "type": "填空题",
+    "difficulty": 1,
+    "content": "函数 f(x)=x²−3x 在 x=2 处的切线斜率为____。",
+    "answer": "1",
+    "hint": "求导后代入 x=2。",
+    "explanation": "f′(x)=2x−3，f′(2)=1。",
+    "sourceType": "原V2基础题",
+    "source": "旧版V2题库",
+    "qualityStatus": "保留作基础题；需在正式发布前再次复核",
+    "knowledgePoint": "函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "f03",
+    "module": "函数",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "函数 f(x)=x³−3x 在区间 (1,+∞) 上的单调性为（）。",
+    "options": [
+      "单调递增",
+      "单调递减",
+      "先增后减",
+      "先减后增"
+    ],
+    "answer": "单调递增",
+    "hint": "求导判断 x>1 时导数符号。",
+    "explanation": "f′(x)=3(x−1)(x+1)>0，故单调递增。",
+    "sourceType": "原V2基础题",
+    "source": "旧版V2题库",
+    "qualityStatus": "保留作基础题；需在正式发布前再次复核",
+    "knowledgePoint": "函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "s01",
+    "module": "数列",
+    "type": "填空题",
+    "difficulty": 1,
+    "content": "等差数列首项 a₁=3，公差 d=−2，则 a₆=____。",
+    "answer": "-7",
+    "hint": "aₙ=a₁+(n−1)d。",
+    "explanation": "a₆=3+5×(−2)=−7。",
+    "sourceType": "原V2基础题",
+    "source": "旧版V2题库",
+    "qualityStatus": "保留作基础题；需在正式发布前再次复核",
+    "knowledgePoint": "数列",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "s02",
+    "module": "数列",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "等比数列 a₁=2，公比 q=3，前 4 项和 S₄ 为（）。",
+    "options": [
+      "40",
+      "60",
+      "80",
+      "120"
+    ],
+    "answer": "80",
+    "hint": "计算 2+6+18+54。",
+    "explanation": "S₄=2+6+18+54=80。",
+    "sourceType": "原V2基础题",
+    "source": "旧版V2题库",
+    "qualityStatus": "保留作基础题；需在正式发布前再次复核",
+    "knowledgePoint": "数列",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "t01",
+    "module": "三角函数",
+    "type": "填空题",
+    "difficulty": 1,
+    "content": "若 sin α=3/5，且 α 为锐角，则 cos α=____。",
+    "answer": "4/5",
+    "hint": "利用平方关系，锐角余弦为正。",
+    "explanation": "cos α=√(1−9/25)=4/5。",
+    "sourceType": "原V2基础题",
+    "source": "旧版V2题库",
+    "qualityStatus": "保留作基础题；需在正式发布前再次复核",
+    "knowledgePoint": "三角函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "t02",
+    "module": "三角函数",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "函数 y=2sin(3x) 的最小正周期是（）。",
+    "options": [
+      "2π",
+      "π",
+      "2π/3",
+      "π/3"
+    ],
+    "answer": "2π/3",
+    "hint": "周期 T=2π/|ω|。",
+    "explanation": "T=2π/3。",
+    "sourceType": "原V2基础题",
+    "source": "旧版V2题库",
+    "qualityStatus": "保留作基础题；需在正式发布前再次复核",
+    "knowledgePoint": "三角函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "v01",
+    "module": "平面向量",
+    "type": "填空题",
+    "difficulty": 1,
+    "content": "向量 a=(2,1)，b=(−1,3)，则 a·b=____。",
+    "answer": "1",
+    "hint": "对应坐标相乘后求和。",
+    "explanation": "2×(−1)+1×3=1。",
+    "sourceType": "原V2基础题",
+    "source": "旧版V2题库",
+    "qualityStatus": "保留作基础题；需在正式发布前再次复核",
+    "knowledgePoint": "平面向量",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "g01",
+    "module": "立体几何",
+    "type": "填空题",
+    "difficulty": 1,
+    "content": "正方体棱长为 2，其体积为____。",
+    "answer": "8",
+    "hint": "体积等于棱长的三次方。",
+    "explanation": "V=2³=8。",
+    "sourceType": "原V2基础题",
+    "source": "旧版V2题库",
+    "qualityStatus": "保留作基础题；需在正式发布前再次复核",
+    "knowledgePoint": "立体几何",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "a01",
+    "module": "解析几何",
+    "type": "填空题",
+    "difficulty": 1,
+    "content": "过点 (1,2)，斜率为 3 的直线方程为____（一般式）。",
+    "answer": "3x-y-1=0",
+    "hint": "用点斜式整理。",
+    "explanation": "y−2=3(x−1)，即 3x−y−1=0。",
+    "sourceType": "原V2基础题",
+    "source": "旧版V2题库",
+    "qualityStatus": "保留作基础题；需在正式发布前再次复核",
+    "knowledgePoint": "解析几何",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "a02",
+    "module": "解析几何",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "圆 (x−2)²+(y+1)²=9 的圆心和半径为（）。",
+    "options": [
+      "(2,−1)，3",
+      "(−2,1)，3",
+      "(2,1)，9",
+      "(−2,−1)，9"
+    ],
+    "answer": "(2,−1)，3",
+    "hint": "对照圆的标准方程。",
+    "explanation": "圆心 (2,−1)，半径 3。",
+    "sourceType": "原V2基础题",
+    "source": "旧版V2题库",
+    "qualityStatus": "保留作基础题；需在正式发布前再次复核",
+    "knowledgePoint": "解析几何",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "p01",
+    "module": "概率统计",
+    "type": "填空题",
+    "difficulty": 1,
+    "content": "从 1，2，3，4 中随机取一个，取到偶数的概率为____。",
+    "answer": "1/2",
+    "hint": "2 个偶数，共 4 个等可能结果。",
+    "explanation": "P=2/4=1/2。",
+    "sourceType": "原V2基础题",
+    "source": "旧版V2题库",
+    "qualityStatus": "保留作基础题；需在正式发布前再次复核",
+    "knowledgePoint": "概率统计",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "p02",
+    "module": "概率统计",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "P(A)=0.6，P(B)=0.5，P(A∩B)=0.3，则 P(A|B)=（）。",
+    "options": [
+      "0.3",
+      "0.5",
+      "0.6",
+      "0.8"
+    ],
+    "answer": "0.6",
+    "hint": "条件概率等于交集概率除以条件事件概率。",
+    "explanation": "P(A|B)=0.3/0.5=0.6。",
+    "sourceType": "原V2基础题",
+    "source": "旧版V2题库",
+    "qualityStatus": "保留作基础题；需在正式发布前再次复核",
+    "knowledgePoint": "概率统计",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "c01",
+    "module": "集合与逻辑",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "A={1,2,3}，B={2,3,4}，则 A∩B=（）。",
+    "options": [
+      "{1,4}",
+      "{2,3}",
+      "{1,2,3,4}",
+      "∅"
+    ],
+    "answer": "{2,3}",
+    "hint": "交集是共同元素。",
+    "explanation": "共同元素为 2、3。",
+    "sourceType": "原V2基础题",
+    "source": "旧版V2题库",
+    "qualityStatus": "保留作基础题；需在正式发布前再次复核",
+    "knowledgePoint": "集合与逻辑",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "i01",
+    "module": "不等式与最值",
+    "type": "填空题",
+    "difficulty": 1,
+    "content": "不等式 x²−5x+6<0 的解集为____。",
+    "answer": "(2,3)",
+    "hint": "因式分解并判断符号。",
+    "explanation": "(x−2)(x−3)<0，解为 (2,3)。",
+    "sourceType": "原V2基础题",
+    "source": "旧版V2题库",
+    "qualityStatus": "保留作基础题；需在正式发布前再次复核",
+    "knowledgePoint": "不等式与最值",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "i02",
+    "module": "复数",
+    "type": "填空题",
+    "difficulty": 1,
+    "content": "复数 z=3−4i 的模 |z|=____。",
+    "answer": "5",
+    "hint": "|a+bi|=√(a²+b²)。",
+    "explanation": "|z|=√(9+16)=5。",
+    "sourceType": "原V2基础题",
+    "source": "旧版V2题库",
+    "qualityStatus": "保留作基础题；需在正式发布前再次复核",
+    "knowledgePoint": "复数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "m01",
+    "module": "计数原理",
+    "type": "填空题",
+    "difficulty": 2,
+    "content": "从 5 名学生中选 2 名组成小组，不考虑顺序，共有____种选法。",
+    "answer": "10",
+    "hint": "计算组合数 C(5,2)。",
+    "explanation": "C(5,2)=10。",
+    "sourceType": "原V2基础题",
+    "source": "旧版V2题库",
+    "qualityStatus": "保留作基础题；需在正式发布前再次复核",
+    "knowledgePoint": "计数原理",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "d01",
+    "module": "导数综合",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "函数 f(x)=x²−4x+1 在实数范围内的最小值为（）。",
+    "options": [
+      "−5",
+      "−4",
+      "−3",
+      "1"
+    ],
+    "answer": "−3",
+    "hint": "配方或求导找顶点。",
+    "explanation": "f(x)=(x−2)²−3，最小值为 −3。",
+    "sourceType": "原V2基础题",
+    "source": "旧版V2题库",
+    "qualityStatus": "保留作基础题；需在正式发布前再次复核",
+    "knowledgePoint": "导数综合",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "n01",
+    "module": "数学建模",
+    "type": "填空题",
+    "difficulty": 1,
+    "content": "商品原价 100 元，先涨价 20%，再降价 20%，现价为____元。",
+    "answer": "96",
+    "hint": "第二次变化基于涨价后的价格。",
+    "explanation": "100×1.2×0.8=96 元。",
+    "sourceType": "原V2基础题",
+    "source": "旧版V2题库",
+    "qualityStatus": "保留作基础题；需在正式发布前再次复核",
+    "knowledgePoint": "数学建模",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "s03",
+    "module": "数列",
+    "type": "填空题",
+    "difficulty": 1,
+    "content": "数列 1，2，3，…，n 的前 n 项和为____。",
+    "answer": "n(n+1)/2",
+    "hint": "使用等差数列求和公式。",
+    "explanation": "Sₙ=n(1+n)/2。",
+    "sourceType": "原V2基础题",
+    "source": "旧版V2题库",
+    "qualityStatus": "保留作基础题；需在正式发布前再次复核",
+    "knowledgePoint": "数列",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "c02",
+    "module": "集合与逻辑",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "A=(-2,3]，B=[1,5)，则 A∩B=（ ）。",
+    "options": [
+      "(-2,1)",
+      "(1,3]",
+      "[1,5)",
+      "[1,3]"
+    ],
+    "answer": "[1,3]",
+    "hint": "交集取同时属于两个集合的部分。",
+    "explanation": "同时满足 x>-2、x≤3、x≥1、x<5，故为 [1,3]。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "集合与逻辑",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "c03",
+    "module": "集合与逻辑",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "集合 A={x∈Z|-2≤x<3} 的元素个数为（ ）。",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "3"
+    ],
+    "answer": "5",
+    "hint": "列出区间内的整数。",
+    "explanation": "A={-2,-1,0,1,2}，共5个元素。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "集合与逻辑",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "c04",
+    "module": "集合与逻辑",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "命题“∀x∈R，x²+1>0”的否定是（ ）。",
+    "options": [
+      "∀x∈R，x²+1≤0",
+      "∃x∈R，使 x²+1≤0",
+      "∃x∈R，使 x²+1>0",
+      "∀x∈R，x²+1<0"
+    ],
+    "answer": "∃x∈R，使 x²+1≤0",
+    "hint": "全称命题的否定改为存在，并否定结论。",
+    "explanation": "¬(∀x P(x)) 等价于 ∃x ¬P(x)，故结论为 x²+1≤0。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "集合与逻辑",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "c05",
+    "module": "集合与逻辑",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "若 A={1,2,3,4}，B={2,4,6}，则 A∪B=（ ）。",
+    "options": [
+      "{1,2,3,4,6}",
+      "{2,4}",
+      "{1,2,3,4,6,8}",
+      "{1,3,6}"
+    ],
+    "answer": "{1,2,3,4,6}",
+    "hint": "并集包含两集合中的所有不同元素。",
+    "explanation": "合并并去重得到 {1,2,3,4,6}。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "集合与逻辑",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "c06",
+    "module": "集合与逻辑",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "设全集 U=R，A=(-∞,2]，则 ∁ᵤA=（ ）。",
+    "options": [
+      "[2,+∞)",
+      "(-∞,2)",
+      "R",
+      "(2,+∞)"
+    ],
+    "answer": "(2,+∞)",
+    "hint": "补集取全集中不属于 A 的元素。",
+    "explanation": "x≤2 不在补集中，因此补集为 x>2。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "集合与逻辑",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "c07",
+    "module": "集合与逻辑",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "“x=2”是“x²=4”的（ ）。",
+    "options": [
+      "必要不充分条件",
+      "充要条件",
+      "充分不必要条件",
+      "既不充分也不必要条件"
+    ],
+    "answer": "充分不必要条件",
+    "hint": "比较两命题的推出关系。",
+    "explanation": "x=2 可推出 x²=4；但 x²=4 还允许 x=-2。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "集合与逻辑",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "c08",
+    "module": "集合与逻辑",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "若集合 A 有3个元素，则其子集个数为（ ）。",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "3"
+    ],
+    "answer": "8",
+    "hint": "每个元素有选入或不选两种选择。",
+    "explanation": "子集数为 2³=8。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "集合与逻辑",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "c09",
+    "module": "集合与逻辑",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "不等式 |x-1|<2 的解集为（ ）。",
+    "options": [
+      "(-1,3)",
+      "(-3,1)",
+      "[-1,3]",
+      "(-1,2)"
+    ],
+    "answer": "(-1,3)",
+    "hint": "将绝对值不等式改写成双边不等式。",
+    "explanation": "-2<x-1<2，故 -1<x<3。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "集合与逻辑",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "f04",
+    "module": "函数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "函数 f(x)=√(5-2x) 的定义域为（ ）。",
+    "options": [
+      "(-∞,5/2)",
+      "[5/2,+∞)",
+      "R",
+      "(-∞,5/2]"
+    ],
+    "answer": "(-∞,5/2]",
+    "hint": "被开方数须非负。",
+    "explanation": "5-2x≥0，解得 x≤5/2。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "f05",
+    "module": "函数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "函数 f(x)=2x+1，f(3)=（ ）。",
+    "options": [
+      "6",
+      "5",
+      "7",
+      "8"
+    ],
+    "answer": "7",
+    "hint": "把 x=3 代入函数表达式。",
+    "explanation": "f(3)=2×3+1=7。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "f06",
+    "module": "函数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "函数 f(x)=x² 的图象关于（ ）对称。",
+    "options": [
+      "x轴",
+      "y轴",
+      "原点",
+      "直线 y=x"
+    ],
+    "answer": "y轴",
+    "hint": "检验 f(-x) 与 f(x) 的关系。",
+    "explanation": "f(-x)=(-x)²=x²=f(x)，是偶函数，图象关于 y 轴对称。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "f07",
+    "module": "函数",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "若 f(x)=x+2，g(x)=3x，则 (f∘g)(2)=（ ）。",
+    "options": [
+      "8",
+      "6",
+      "7",
+      "10"
+    ],
+    "answer": "8",
+    "hint": "先计算 g(2)，再代入 f。",
+    "explanation": "g(2)=6，f(6)=8。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "f08",
+    "module": "函数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "函数 y=|x-2| 的最小值为（ ）。",
+    "options": [
+      "1",
+      "2",
+      "-2",
+      "0"
+    ],
+    "answer": "0",
+    "hint": "绝对值恒非负，并可取到0。",
+    "explanation": "x=2 时 |x-2|=0。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "f09",
+    "module": "函数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "函数 f(x)=1/(x²-4) 的定义域为（ ）。",
+    "options": [
+      "R\\{2}",
+      "R\\{-4,4}",
+      "R\\{-2,2}",
+      "(-2,2)"
+    ],
+    "answer": "R\\{-2,2}",
+    "hint": "分母不能为0。",
+    "explanation": "x²-4=0 得 x=±2，需排除。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "f10",
+    "module": "函数",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "若 f(x)=x²-4x+3，则 f(x) 的零点为（ ）。",
+    "options": [
+      "-1和-3",
+      "1和3",
+      "1和-3",
+      "2和3"
+    ],
+    "answer": "1和3",
+    "hint": "令二次函数等于0并因式分解。",
+    "explanation": "x²-4x+3=(x-1)(x-3)，零点为1、3。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "f11",
+    "module": "函数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "函数 f(x)=3^x 在 R 上（ ）。",
+    "options": [
+      "单调递增",
+      "单调递减",
+      "先增后减",
+      "周期函数"
+    ],
+    "answer": "单调递增",
+    "hint": "指数函数底数大于1。",
+    "explanation": "底数3>1，故在实数域上严格递增。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "t03",
+    "module": "三角函数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "sin(π/6)=（ ）。",
+    "options": [
+      "√3/2",
+      "√2/2",
+      "1",
+      "1/2"
+    ],
+    "answer": "1/2",
+    "hint": "利用特殊角三角函数值。",
+    "explanation": "30°角的正弦值为1/2。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "三角函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "t04",
+    "module": "三角函数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "函数 y=sin(2x) 的最小正周期为（ ）。",
+    "options": [
+      "2π",
+      "π/2",
+      "π",
+      "4π"
+    ],
+    "answer": "π",
+    "hint": "正弦函数 y=sin(kx) 的周期与 |k| 有关。",
+    "explanation": "T=2π/|2|=π。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "三角函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "t05",
+    "module": "三角函数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "若 cos α=3/5，且 α 为锐角，则 sin α=（ ）。",
+    "options": [
+      "3/4",
+      "4/5",
+      "5/4",
+      "1/5"
+    ],
+    "answer": "4/5",
+    "hint": "使用 sin²α+cos²α=1，并取正值。",
+    "explanation": "sinα=√(1-9/25)=4/5。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "三角函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "t06",
+    "module": "三角函数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "函数 y=2cos x 的最大值为（ ）。",
+    "options": [
+      "2",
+      "1",
+      "-2",
+      "4"
+    ],
+    "answer": "2",
+    "hint": "余弦函数值范围为[-1,1]。",
+    "explanation": "2cosx 的最大值为2。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "三角函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "t07",
+    "module": "三角函数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "若 tan α=1，且 α∈(0,π/2)，则 α=（ ）。",
+    "options": [
+      "π/6",
+      "π/3",
+      "π/2",
+      "π/4"
+    ],
+    "answer": "π/4",
+    "hint": "在第一象限查特殊角。",
+    "explanation": "tan(π/4)=1。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "三角函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "t08",
+    "module": "三角函数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "sin(π-x)=（ ）。",
+    "options": [
+      "-sin x",
+      "cos x",
+      "sin x",
+      "-cos x"
+    ],
+    "answer": "sin x",
+    "hint": "利用正弦函数的诱导公式。",
+    "explanation": "sin(π-x)=sinx。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "三角函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "t09",
+    "module": "三角函数",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "函数 y=sin(x+π/3) 的图象由 y=sin x（ ）。",
+    "options": [
+      "向右平移 π/3",
+      "向左平移 π/3",
+      "向左平移 π",
+      "向上平移 π/3"
+    ],
+    "answer": "向左平移 π/3",
+    "hint": "括号内加常数对应水平平移方向相反。",
+    "explanation": "sin(x+π/3) 是 sinx 向左平移 π/3。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "三角函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "t10",
+    "module": "三角函数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "若 sin x=0，且 x∈[0,2π)，则 x=（ ）。",
+    "options": [
+      "0或π",
+      "π/2或3π/2",
+      "0或2π",
+      "π/3或4π/3"
+    ],
+    "answer": "0或π",
+    "hint": "单位圆上纵坐标为0的点。",
+    "explanation": "区间包含0、不包含2π，解为0、π。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "三角函数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "s04",
+    "module": "数列",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "等差数列 a₁=5，d=3，则 a₁₀=（ ）。",
+    "options": [
+      "27",
+      "30",
+      "35",
+      "32"
+    ],
+    "answer": "32",
+    "hint": "通项公式 aₙ=a₁+(n-1)d。",
+    "explanation": "a₁₀=5+9×3=32。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "数列",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "s05",
+    "module": "数列",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "等差数列 a₁=2，a₅=14，则公差 d=（ ）。",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "12"
+    ],
+    "answer": "3",
+    "hint": "a₅=a₁+4d。",
+    "explanation": "14=2+4d，d=3。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "数列",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "s06",
+    "module": "数列",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "等比数列 a₁=3，q=2，则 a₆=（ ）。",
+    "options": [
+      "48",
+      "96",
+      "64",
+      "192"
+    ],
+    "answer": "96",
+    "hint": "aₙ=a₁qⁿ⁻¹。",
+    "explanation": "a₆=3×2⁵=96。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "数列",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "s07",
+    "module": "数列",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "等差数列首项2，公差4，前10项和 S₁₀=（ ）。",
+    "options": [
+      "200",
+      "180",
+      "220",
+      "100"
+    ],
+    "answer": "200",
+    "hint": "使用 Sₙ=n(a₁+aₙ)/2。",
+    "explanation": "a₁₀=2+9×4=38，S₁₀=10(2+38)/2=200。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "数列",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "s08",
+    "module": "数列",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "数列 aₙ=2n-1 的前5项和为（ ）。",
+    "options": [
+      "20",
+      "15",
+      "30",
+      "25"
+    ],
+    "answer": "25",
+    "hint": "写出前5项或使用求和公式。",
+    "explanation": "前5项为1、3、5、7、9，和为25。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "数列",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "s09",
+    "module": "数列",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "等比数列 a₁=4，q=1/2，则 a₄=（ ）。",
+    "options": [
+      "1",
+      "1/4",
+      "1/2",
+      "2"
+    ],
+    "answer": "1/2",
+    "hint": "连续乘以公比。",
+    "explanation": "a₄=4×(1/2)³=1/2。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "数列",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "s10",
+    "module": "数列",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "若等差数列 a₃=8，a₇=20，则 a₅=（ ）。",
+    "options": [
+      "12",
+      "14",
+      "16",
+      "10"
+    ],
+    "answer": "14",
+    "hint": "等差数列中间项等于两侧项的平均数。",
+    "explanation": "a₅=(a₃+a₇)/2=14。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "数列",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "s11",
+    "module": "数列",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "1+2+…+20=（ ）。",
+    "options": [
+      "210",
+      "200",
+      "220",
+      "190"
+    ],
+    "answer": "210",
+    "hint": "使用前 n 个正整数求和公式。",
+    "explanation": "20×21/2=210。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "数列",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "v02",
+    "module": "平面向量",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "向量 a=(1,2)，b=(3,4)，则 a·b=（ ）。",
+    "options": [
+      "7",
+      "10",
+      "12",
+      "11"
+    ],
+    "answer": "11",
+    "hint": "点积为对应坐标乘积之和。",
+    "explanation": "1×3+2×4=11。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "平面向量",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "v03",
+    "module": "平面向量",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "向量 a=(3,4) 的模为（ ）。",
+    "options": [
+      "7",
+      "√7",
+      "5",
+      "4"
+    ],
+    "answer": "5",
+    "hint": "模为坐标平方和的平方根。",
+    "explanation": "|a|=√(9+16)=5。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "平面向量",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "v04",
+    "module": "平面向量",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "向量 a=(2,0)，b=(0,5)，则 a 与 b 的夹角为（ ）。",
+    "options": [
+      "0",
+      "π/2",
+      "π/4",
+      "π"
+    ],
+    "answer": "π/2",
+    "hint": "点积为0且两向量非零。",
+    "explanation": "a·b=0，故垂直，夹角为π/2。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "平面向量",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "v05",
+    "module": "平面向量",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "若 a=(1,-2)，则 3a=（ ）。",
+    "options": [
+      "(3,-6)",
+      "(3,-2)",
+      "(1,-6)",
+      "(-3,6)"
+    ],
+    "answer": "(3,-6)",
+    "hint": "数乘向量时每个坐标都乘以3。",
+    "explanation": "3(1,-2)=(3,-6)。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "平面向量",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "v06",
+    "module": "平面向量",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "A(1,2)，B(4,6)，则向量 AB=（ ）。",
+    "options": [
+      "(5,8)",
+      "(-3,-4)",
+      "(4,3)",
+      "(3,4)"
+    ],
+    "answer": "(3,4)",
+    "hint": "终点坐标减起点坐标。",
+    "explanation": "AB=(4-1,6-2)=(3,4)。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "平面向量",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "v07",
+    "module": "平面向量",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "若 |a|=2，|b|=3，夹角为 π/3，则 a·b=（ ）。",
+    "options": [
+      "6",
+      "√3",
+      "3",
+      "1"
+    ],
+    "answer": "3",
+    "hint": "使用点积的模与夹角表达式。",
+    "explanation": "a·b=2×3×cos(π/3)=3。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "平面向量",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "v08",
+    "module": "平面向量",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "向量 a=(x,2)，b=(3,1) 垂直，则 x=（ ）。",
+    "options": [
+      "2/3",
+      "-2/3",
+      "-3/2",
+      "3/2"
+    ],
+    "answer": "-2/3",
+    "hint": "垂直向量点积为0。",
+    "explanation": "3x+2=0，x=-2/3。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "平面向量",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "v09",
+    "module": "平面向量",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "A(0,0)，B(2,4)，线段 AB 中点坐标为（ ）。",
+    "options": [
+      "(1,2)",
+      "(2,2)",
+      "(1,4)",
+      "(0,2)"
+    ],
+    "answer": "(1,2)",
+    "hint": "中点坐标分别取两端坐标的平均数。",
+    "explanation": "((0+2)/2,(0+4)/2)=(1,2)。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "平面向量",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "a03",
+    "module": "解析几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "直线 y=2x-3 的斜率为（ ）。",
+    "options": [
+      "-3",
+      "3",
+      "1/2",
+      "2"
+    ],
+    "answer": "2",
+    "hint": "斜截式 y=kx+b 中 x 的系数是斜率。",
+    "explanation": "斜率 k=2。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "解析几何",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "a04",
+    "module": "解析几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "圆 x²+y²=25 的半径为（ ）。",
+    "options": [
+      "25",
+      "10",
+      "5",
+      "√5"
+    ],
+    "answer": "5",
+    "hint": "标准圆方程半径平方等于右侧常数。",
+    "explanation": "r²=25，r=5。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "解析几何",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "a05",
+    "module": "解析几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "抛物线 y²=8x 的焦点坐标为（ ）。",
+    "options": [
+      "(4,0)",
+      "(2,0)",
+      "(0,2)",
+      "(0,4)"
+    ],
+    "answer": "(2,0)",
+    "hint": "与 y²=4px 对照。",
+    "explanation": "4p=8，p=2，焦点为(p,0)=(2,0)。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "解析几何",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "a06",
+    "module": "解析几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "椭圆 x²/25+y²/9=1 的长半轴长为（ ）。",
+    "options": [
+      "5",
+      "3",
+      "25",
+      "4"
+    ],
+    "answer": "5",
+    "hint": "分母较大的平方根是长半轴长。",
+    "explanation": "a²=25，a=5。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "解析几何",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "a07",
+    "module": "解析几何",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "双曲线 x²/9-y²/16=1 的渐近线为（ ）。",
+    "options": [
+      "y=±3x/4",
+      "y=±x",
+      "y=±12x",
+      "y=±4x/3"
+    ],
+    "answer": "y=±4x/3",
+    "hint": "标准双曲线渐近线 y=±(b/a)x。",
+    "explanation": "a=3，b=4，渐近线 y=±4x/3。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "解析几何",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "a08",
+    "module": "解析几何",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "点 P(1,2) 到直线 3x+4y-10=0 的距离为（ ）。",
+    "options": [
+      "1",
+      "2/5",
+      "1/5",
+      "3/5"
+    ],
+    "answer": "1/5",
+    "hint": "使用点到直线距离公式。",
+    "explanation": "|3×1+4×2-10|/√(3²+4²)=1/5。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "解析几何",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "a09",
+    "module": "解析几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "直线 x-2y+4=0 的斜率为（ ）。",
+    "options": [
+      "-1/2",
+      "1/2",
+      "2",
+      "-2"
+    ],
+    "answer": "1/2",
+    "hint": "化为 y=kx+b。",
+    "explanation": "2y=x+4，y=x/2+2，斜率1/2。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "解析几何",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "a10",
+    "module": "解析几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "两点 A(1,1)，B(4,5) 间距离为（ ）。",
+    "options": [
+      "5",
+      "4",
+      "√13",
+      "6"
+    ],
+    "answer": "5",
+    "hint": "使用两点距离公式。",
+    "explanation": "距离=√(3²+4²)=5。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "解析几何",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "g02",
+    "module": "立体几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "正方体棱长为3，体对角线长为（ ）。",
+    "options": [
+      "3√2",
+      "6",
+      "9",
+      "3√3"
+    ],
+    "answer": "3√3",
+    "hint": "空间对角线由三条互相垂直棱构成。",
+    "explanation": "d=√(3²+3²+3²)=3√3。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "立体几何",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "g03",
+    "module": "立体几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "圆柱底面半径2，高5，体积为（ ）。",
+    "options": [
+      "10π",
+      "25π",
+      "20π",
+      "40π"
+    ],
+    "answer": "20π",
+    "hint": "圆柱体积为底面积乘高。",
+    "explanation": "V=π×2²×5=20π。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "立体几何",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "g04",
+    "module": "立体几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "圆锥底面半径3，高4，体积为（ ）。",
+    "options": [
+      "36π",
+      "12π",
+      "4π",
+      "9π"
+    ],
+    "answer": "12π",
+    "hint": "圆锥体积是同底同高圆柱的三分之一。",
+    "explanation": "V=1/3×π×9×4=12π。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "立体几何",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "g05",
+    "module": "立体几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "球的半径为3，表面积为（ ）。",
+    "options": [
+      "36π",
+      "12π",
+      "27π",
+      "9π"
+    ],
+    "answer": "36π",
+    "hint": "球表面积公式为4πr²。",
+    "explanation": "4π×9=36π。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "立体几何",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "g06",
+    "module": "立体几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "底面积为12、高为5的棱柱体积为（ ）。",
+    "options": [
+      "17",
+      "30",
+      "120",
+      "60"
+    ],
+    "answer": "60",
+    "hint": "棱柱体积等于底面积乘高。",
+    "explanation": "V=12×5=60。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "立体几何",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "g07",
+    "module": "立体几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "底面积为9、高为6的三棱锥体积为（ ）。",
+    "options": [
+      "54",
+      "27",
+      "18",
+      "15"
+    ],
+    "answer": "18",
+    "hint": "锥体体积为底面积乘高再除以3。",
+    "explanation": "V=1/3×9×6=18。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "立体几何",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "g08",
+    "module": "立体几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "正方体棱长为2，其表面积为（ ）。",
+    "options": [
+      "8",
+      "24",
+      "16",
+      "12"
+    ],
+    "answer": "24",
+    "hint": "正方体有6个全等正方形面。",
+    "explanation": "S=6×2²=24。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "立体几何",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "g09",
+    "module": "立体几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "长方体长3、宽4、高12，其体对角线长为（ ）。",
+    "options": [
+      "13",
+      "12",
+      "15",
+      "19"
+    ],
+    "answer": "13",
+    "hint": "体对角线平方等于三条棱长平方和。",
+    "explanation": "d=√(9+16+144)=√169=13。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "立体几何",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "p03",
+    "module": "概率统计",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "掷一枚公平骰子，点数大于4的概率为（ ）。",
+    "options": [
+      "1/2",
+      "1/6",
+      "2/3",
+      "1/3"
+    ],
+    "answer": "1/3",
+    "hint": "有利结果为5、6，共2种，样本空间6种。",
+    "explanation": "P=2/6=1/3。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "概率统计",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "p04",
+    "module": "概率统计",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "从5名学生中随机选1名，选中指定学生的概率为（ ）。",
+    "options": [
+      "1/4",
+      "1/2",
+      "1/5",
+      "4/5"
+    ],
+    "answer": "1/5",
+    "hint": "所有学生被选中的机会相同。",
+    "explanation": "1名有利对象，5名等可能对象，概率1/5。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "概率统计",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "p05",
+    "module": "概率统计",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "袋中有3个红球、2个蓝球，随机取1球，取到蓝球概率为（ ）。",
+    "options": [
+      "3/5",
+      "2/5",
+      "1/2",
+      "2/3"
+    ],
+    "answer": "2/5",
+    "hint": "蓝球数除以球的总数。",
+    "explanation": "2/(3+2)=2/5。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "概率统计",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "p06",
+    "module": "概率统计",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "随机变量 X 取值0、1，且 P(X=1)=0.7，则 E(X)=（ ）。",
+    "options": [
+      "0.7",
+      "0.3",
+      "1",
+      "0.5"
+    ],
+    "answer": "0.7",
+    "hint": "离散随机变量期望为各取值乘概率之和。",
+    "explanation": "E(X)=0×0.3+1×0.7=0.7。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "概率统计",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "p07",
+    "module": "概率统计",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "若事件 A、B 相互独立，P(A)=0.4，P(B)=0.5，则 P(A∩B)=（ ）。",
+    "options": [
+      "0.9",
+      "0.4",
+      "0.1",
+      "0.2"
+    ],
+    "answer": "0.2",
+    "hint": "独立事件交概率等于概率乘积。",
+    "explanation": "0.4×0.5=0.2。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "概率统计",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "p08",
+    "module": "概率统计",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "数据 2，4，6，8，10 的平均数为（ ）。",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "8"
+    ],
+    "answer": "6",
+    "hint": "平均数为总和除以数据个数。",
+    "explanation": "总和30，个数5，平均数6。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "概率统计",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "p09",
+    "module": "概率统计",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "从4名学生中选2名，选法数为（ ）。",
+    "options": [
+      "8",
+      "6",
+      "12",
+      "4"
+    ],
+    "answer": "6",
+    "hint": "不考虑顺序，使用组合数。",
+    "explanation": "C(4,2)=4×3/2=6。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "概率统计",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "p10",
+    "module": "概率统计",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "若 P(A)=0.25，则事件 A 的对立事件概率为（ ）。",
+    "options": [
+      "0.75",
+      "0.25",
+      "1.25",
+      "0.5"
+    ],
+    "answer": "0.75",
+    "hint": "对立事件概率之和为1。",
+    "explanation": "1-0.25=0.75。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "概率统计",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "i03",
+    "module": "不等式与最值",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "不等式 2x-5≥3 的解集为（ ）。",
+    "options": [
+      "(4,+∞)",
+      "(-∞,4]",
+      "[1,+∞)",
+      "[4,+∞)"
+    ],
+    "answer": "[4,+∞)",
+    "hint": "移项后除以正数2，方向不变。",
+    "explanation": "2x≥8，x≥4。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "不等式与最值",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "i04",
+    "module": "不等式与最值",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "不等式 x²-9≤0 的解集为（ ）。",
+    "options": [
+      "(-3,3)",
+      "(-∞,-3]∪[3,+∞)",
+      "[-3,3]",
+      "[0,3]"
+    ],
+    "answer": "[-3,3]",
+    "hint": "平方不等式可转化为 -3≤x≤3。",
+    "explanation": "x²≤9 等价于 |x|≤3，端点包含。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "不等式与最值",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "i05",
+    "module": "复数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "复数 z=1+√3 i 的模为（ ）。",
+    "options": [
+      "√3",
+      "2",
+      "1",
+      "4"
+    ],
+    "answer": "2",
+    "hint": "复数模为实部平方与虚部平方和的平方根。",
+    "explanation": "|z|=√(1+3)=2。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "复数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "i06",
+    "module": "复数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "复数 (2+i)+(3-4i)=（ ）。",
+    "options": [
+      "5-3i",
+      "5+5i",
+      "1-3i",
+      "6-4i"
+    ],
+    "answer": "5-3i",
+    "hint": "实部与实部相加，虚部与虚部相加。",
+    "explanation": "2+3=5，1-4=-3。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "复数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "i07",
+    "module": "复数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "若 z=2-3i，则 z 的共轭复数为（ ）。",
+    "options": [
+      "-2+3i",
+      "2-3i",
+      "-2-3i",
+      "2+3i"
+    ],
+    "answer": "2+3i",
+    "hint": "共轭复数保持实部，虚部变号。",
+    "explanation": "共轭为2+3i。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "复数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "i08",
+    "module": "不等式与最值",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "不等式 (x-1)(x-4)>0 的解集为（ ）。",
+    "options": [
+      "(1,4)",
+      "(-∞,1]∪[4,+∞)",
+      "(-∞,1)∪(4,+∞)",
+      "(-∞,4)"
+    ],
+    "answer": "(-∞,1)∪(4,+∞)",
+    "hint": "乘积为正时两因式同号。",
+    "explanation": "临界点1、4，外侧区间为正且端点不取。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "不等式与最值",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "i09",
+    "module": "不等式与最值",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "若 a>0，b>0，且 ab=16，则 a+b 的最小值为（ ）。",
+    "options": [
+      "4",
+      "8",
+      "16",
+      "32"
+    ],
+    "answer": "8",
+    "hint": "使用正数的基本不等式。",
+    "explanation": "a+b≥2√ab=8，a=b=4时取等。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "不等式与最值",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "i10",
+    "module": "复数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "复数 z=−i 的平方 z²=（ ）。",
+    "options": [
+      "−1",
+      "1",
+      "i",
+      "−i"
+    ],
+    "answer": "−1",
+    "hint": "注意 i²=-1。",
+    "explanation": "(-i)²=i²=-1。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "复数",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "d02",
+    "module": "导数综合",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "函数 f(x)=x³ 的导数为（ ）。",
+    "options": [
+      "x²",
+      "3x",
+      "x³",
+      "3x²"
+    ],
+    "answer": "3x²",
+    "hint": "使用幂函数求导法则。",
+    "explanation": "(x³)'=3x²。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "导数综合",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "d03",
+    "module": "导数综合",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "函数 f(x)=2x²+3x 的导数 f'(1)=（ ）。",
+    "options": [
+      "4",
+      "5",
+      "7",
+      "6"
+    ],
+    "answer": "7",
+    "hint": "先求导，再代入 x=1。",
+    "explanation": "f'(x)=4x+3，f'(1)=7。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "导数综合",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "d04",
+    "module": "导数综合",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "函数 f(x)=x²-2x 在 x=1 处的切线斜率为（ ）。",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "-2"
+    ],
+    "answer": "0",
+    "hint": "切线斜率等于该点导数值。",
+    "explanation": "f'(x)=2x-2，f'(1)=0。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "导数综合",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "d05",
+    "module": "导数综合",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "函数 f(x)=x² 在区间 (-∞,0) 上（ ）。",
+    "options": [
+      "单调递减",
+      "单调递增",
+      "先增后减",
+      "保持常数"
+    ],
+    "answer": "单调递减",
+    "hint": "导数 f'(x)=2x 在该区间的符号。",
+    "explanation": "x<0 时 f'(x)<0，函数递减。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "导数综合",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "d06",
+    "module": "导数综合",
+    "type": "选择题",
+    "difficulty": 2,
+    "content": "函数 f(x)=x³-3x 的极值点横坐标为（ ）。",
+    "options": [
+      "0和1",
+      "-3和3",
+      "-1和0",
+      "-1和1"
+    ],
+    "answer": "-1和1",
+    "hint": "令导数为0并检查符号变化。",
+    "explanation": "f'=3(x²-1)，临界点±1，导数符号由+变-再变+，均为极值点。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "导数综合",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "d07",
+    "module": "导数综合",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "函数 f(x)=ln x 的导数为（ ）。",
+    "options": [
+      "ln x",
+      "x",
+      "1/x",
+      "eˣ"
+    ],
+    "answer": "1/x",
+    "hint": "记住自然对数的基本求导公式。",
+    "explanation": "(lnx)'=1/x，定义域 x>0。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "导数综合",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "d08",
+    "module": "导数综合",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "函数 f(x)=eˣ 的导数为（ ）。",
+    "options": [
+      "xeˣ",
+      "eˣ",
+      "1/x",
+      "eˣ⁻¹"
+    ],
+    "answer": "eˣ",
+    "hint": "指数函数 e^x 的导数等于自身。",
+    "explanation": "(eˣ)'=eˣ。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "导数综合",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "d09",
+    "module": "导数综合",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "函数 f(x)=x²-6x+5 在 R 上的最小值为（ ）。",
+    "options": [
+      "-4",
+      "-5",
+      "0",
+      "4"
+    ],
+    "answer": "-4",
+    "hint": "配方或利用顶点横坐标。",
+    "explanation": "f=(x-3)²-4，最小值-4。",
+    "sourceType": "原创经典题型",
+    "source": "本次整理原创/改编题，非原卷原题",
+    "qualityStatus": "答案与解析已按公式复核",
+    "knowledgePoint": "导数综合",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  }
+]
