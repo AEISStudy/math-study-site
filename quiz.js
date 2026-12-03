@@ -1,0 +1,419 @@
+// quiz.js
+
+window.Quiz = (function () {
+    let currentQuestions = []; // 当前练习题列表
+    let currentIndex = 0;
+    let currentQuestion = null;
+    let currentAnswer = null;  // 当前题的正确答案
+    let currentIsWrongMode = false; // 区分普通练习和错题复习
+
+    document.addEventListener('DOMContentLoaded', () => {
+        loadQuestions();
+        initQuizEvents();
+        initWrongEvents();
+    });
+
+    // 载入题库（读取 questions.json）
+    function loadQuestions() {
+        fetch('questions.json')
+            .then(res => res.json())
+            .then(data => {
+                AppState.questions = data;
+            })
+            .catch(err => {
+                console.error('加载题库失败', err);
+            });
+    }
+
+    function initQuizEvents() {
+        const loadBtn = document.getElementById('load-quiz');
+        const filterModule = document.getElementById('filter-module');
+        const filterType = document.getElementById('filter-type');
+        const filterDiff = document.getElementById('filter-diff');
+
+        const submitBtn = document.getElementById('submit-answer');
+        const nextBtn = document.getElementById('next-question');
+        const addWrongBtn = document.getElementById('add-to-wrong');
+
+        if (loadBtn) {
+            loadBtn.addEventListener('click', () => {
+                const mod = filterModule.value;
+                const type = filterType.value;
+                const diff = filterDiff.value;
+                startQuiz(mod, type, diff);
+            });
+        }
+
+        if (submitBtn) {
+            submitBtn.addEventListener('click', () => {
+                handleSubmitAnswer(false);
+            });
+        }
+
+        if (nextBtn) {
+            nextBtn.addEventListener('click', () => {
+                gotoNextQuestion();
+            });
+        }
+
+        if (addWrongBtn) {
+            addWrongBtn.addEventListener('click', () => {
+                if (currentQuestion) {
+                    addToWrongBook(currentQuestion.id);
+                    alert('已加入错题本');
+                }
+            });
+        }
+    }
+
+    // 被首页“快速开始”调用
+    function startQuickQuiz() {
+        const all = AppState.questions || [];
+        let selected = [];
+        if (all.length <= 10) {
+            selected = all.slice();
+        } else {
+            const indices = [];
+            while (indices.length < 10) {
+                const idx = Math.floor(Math.random() * all.length);
+                if (!indices.includes(idx)) indices.push(idx);
+            }
+            selected = indices.map(i => all[i]);
+        }
+        prepareQuiz(selected);
+    }
+
+    function startQuiz(mod, type, diff) {
+        const all = AppState.questions || [];
+        let filtered = all;
+        if (mod) filtered = filtered.filter(q => q.module === mod);
+        if (type) filtered = filtered.filter(q => q.type === type);
+        if (diff) filtered = filtered.filter(q => String(q.difficulty) === diff);
+
+        if (!filtered.length) {
+            alert('没有符合条件的题目，请调整筛选条件或先扩充题库。');
+            return;
+        }
+        // 简单限制最多 30 题
+        if (filtered.length > 30) {
+            filtered = filtered.slice(0, 30);
+        }
+        prepareQuiz(filtered);
+    }
+
+    function prepareQuiz(questions) {
+        currentQuestions = questions;
+        currentIndex = 0;
+        currentIsWrongMode = false;
+        document.getElementById('quiz-area').style.display = 'block';
+        showQuestion();
+        updateQuizStatus();
+    }
+
+    function showQuestion() {
+        if (currentIndex >= currentQuestions.length) {
+            document.getElementById('quiz-question').innerHTML = '本次练习结束！可以调整筛选条件或查看学习报告。';
+            document.getElementById('quiz-options').innerHTML = '';
+            document.getElementById('quiz-input-area').innerHTML = '';
+            document.getElementById('submit-answer').style.display = 'none';
+            document.getElementById('quiz-actions').style.display = 'none';
+            return;
+        }
+
+        const q = currentQuestions[currentIndex];
+        currentQuestion = q;
+        currentAnswer = q.answer;
+
+        const qDiv = document.getElementById('quiz-question');
+        qDiv.textContent = `(${q.type}) [${q.module}] ${q.content}`;
+
+        const optionsDiv = document.getElementById('quiz-options');
+        const inputArea = document.getElementById('quiz-input-area');
+        optionsDiv.innerHTML = '';
+        inputArea.innerHTML = '';
+
+        if (q.type === '选择题') {
+            q.options.forEach(opt => {
+                const btn = document.createElement('button');
+                btn.textContent = opt;
+                btn.addEventListener('click', () => {
+                    Array.from(optionsDiv.children).forEach(c => c.classList.remove('selected'));
+                    btn.classList.add('selected');
+                    inputArea.setAttribute('data-user-answer', opt);
+                });
+                optionsDiv.appendChild(btn);
+            });
+        } else {
+            const input = document.createElement('input');
+            input.type = 'text';
+            input.placeholder = '在此输入你的答案';
+            inputArea.appendChild(input);
+        }
+
+        const feedback = document.getElementById('quiz-feedback');
+        feedback.textContent = '';
+        feedback.className = '';
+
+        document.getElementById('submit-answer').style.display = 'inline-block';
+        document.getElementById('quiz-actions').style.display = 'none';
+    }
+
+    function handleSubmitAnswer(fromWrongMode) {
+        const q = currentQuestion;
+        if (!q) return;
+
+        let userAnswer = null;
+        if (q.type === '选择题') {
+            const inputArea = fromWrongMode
+                ? document.getElementById('wrong-input-area')
+                : document.getElementById('quiz-input-area');
+            userAnswer = inputArea.getAttribute('data-user-answer');
+        } else {
+            const inputArea = fromWrongMode
+                ? document.getElementById('wrong-input-area')
+                : document.getElementById('quiz-input-area');
+            const input = inputArea.querySelector('input');
+            if (input) userAnswer = input.value.trim();
+        }
+
+        if (!userAnswer) {
+            alert('请先选择或填写答案');
+            return;
+        }
+
+        const isCorrect = compareAnswer(currentAnswer, userAnswer);
+        const feedback = fromWrongMode
+            ? document.getElementById('wrong-feedback')
+            : document.getElementById('quiz-feedback');
+
+        feedback.textContent = isCorrect
+            ? '回答正确！'
+            : `回答错误，正确答案是：${currentAnswer}。解析：${q.solution || '略'}`;
+        feedback.className = isCorrect ? 'correct' : 'incorrect';
+
+        if (!fromWrongMode) {
+            logPractice(q.id, isCorrect);
+        }
+
+        if (fromWrongMode) {
+            document.getElementById('wrong-actions').style.display = 'inline-block';
+        } else {
+            document.getElementById('quiz-actions').style.display = 'inline-block';
+            document.getElementById('submit-answer').style.display = 'none';
+        }
+
+        if (!fromWrongMode && !isCorrect) {
+            addToWrongBook(q.id);
+        }
+
+        if (window.Report && typeof window.Report.update === 'function') {
+            window.Report.update();
+        }
+    }
+
+    function compareAnswer(correct, user) {
+        const c = String(correct).trim().toLowerCase();
+        const u = String(user).trim().toLowerCase();
+        return c === u;
+    }
+
+    function gotoNextQuestion() {
+        currentIndex++;
+        updateQuizStatus();
+        showQuestion();
+    }
+
+    function updateQuizStatus() {
+        const prog = document.getElementById('quiz-progress');
+        const score = document.getElementById('quiz-score');
+        prog.textContent = `进度：${currentIndex + 1}/${currentQuestions.length}`;
+
+        const ids = currentQuestions.map(q => q.id);
+        const log = AppState.practiceLog.filter(r => ids.includes(r.qid));
+        if (log.length) {
+            const correctCount = log.filter(r => r.correct).length;
+            const acc = Math.round((correctCount / log.length) * 100);
+            score.textContent = `本次练习历史正确率：${acc}%`;
+        } else {
+            score.textContent = '本次练习历史正确率：--';
+        }
+    }
+
+    function logPractice(qid, correct) {
+        const record = {
+            qid,
+            correct,
+            time: new Date().toISOString()
+        };
+        AppState.practiceLog.push(record);
+        window.StorageHelper.savePracticeLog();
+    }
+
+    // ---- 错题本相关 ----
+
+    function initWrongEvents() {
+        const loadWrongBtn = document.getElementById('load-wrong-list');
+        const wrongFilterModule = document.getElementById('wrong-filter-module');
+
+        const wrongSubmitBtn = document.getElementById('wrong-submit-answer');
+        const wrongNextBtn = document.getElementById('wrong-next-question');
+        const wrongMarkBtn = document.getElementById('wrong-mark-mastered');
+
+        if (loadWrongBtn) {
+            loadWrongBtn.addEventListener('click', () => {
+                const mod = wrongFilterModule.value;
+                loadWrongList(mod);
+            });
+        }
+
+        if (wrongSubmitBtn) {
+            wrongSubmitBtn.addEventListener('click', () => {
+                handleSubmitAnswer(true);
+            });
+        }
+
+        if (wrongNextBtn) {
+            wrongNextBtn.addEventListener('click', () => {
+                gotoNextWrongQuestion();
+            });
+        }
+
+        if (wrongMarkBtn) {
+            wrongMarkBtn.addEventListener('click', () => {
+                if (currentQuestion) {
+                    markWrongMastered(currentQuestion.id);
+                    alert('已标记为“已掌握”，下次将不再优先出现。');
+                }
+            });
+        }
+    }
+
+    function addToWrongBook(qid) {
+        const exists = AppState.wrongBook.find(w => w.qid === qid);
+        const now = new Date().toISOString();
+        if (exists) {
+            exists.times += 1;
+            exists.lastTime = now;
+        } else {
+            AppState.wrongBook.push({
+                qid,
+                firstTime: now,
+                lastTime: now,
+                times: 1,
+                mastered: false
+            });
+        }
+        window.StorageHelper.saveWrongBook();
+    }
+
+    let wrongQuestions = [];
+    let wrongIndex = 0;
+
+    function loadWrongList(mod) {
+        const listDiv = document.getElementById('wrong-list');
+        listDiv.innerHTML = '';
+
+        const qMap = {};
+        (AppState.questions || []).forEach(q => { qMap[q.id] = q; });
+
+        let items = AppState.wrongBook
+            .map(w => {
+                const q = qMap[w.qid];
+                if (!q) return null;
+                return { wrong: w, question: q };
+            })
+            .filter(x => x && !x.wrong.mastered);
+
+        if (mod) {
+            items = items.filter(x => x.question.module === mod);
+        }
+
+        wrongQuestions = items.map(x => x.question);
+        wrongIndex = 0;
+
+        if (!items.length) {
+            listDiv.textContent = '当前没有符合条件的未掌握错题。';
+            document.getElementById('wrong-practice').style.display = 'none';
+            return;
+        }
+
+        const ul = document.createElement('ul');
+        items.forEach((item, idx) => {
+            const li = document.createElement('li');
+            li.textContent = `[${item.question.module}] (${item.question.type}) ${item.question.content.slice(0, 20)}... （做错 ${item.wrong.times} 次）`;
+            li.style.cursor = 'pointer';
+            li.addEventListener('click', () => {
+                wrongIndex = idx;
+                startWrongPractice();
+            });
+            ul.appendChild(li);
+        });
+        listDiv.appendChild(ul);
+
+        startWrongPractice();
+    }
+
+    function startWrongPractice() {
+        if (!wrongQuestions.length) return;
+        currentIsWrongMode = true;
+        const q = wrongQuestions[wrongIndex];
+        currentQuestion = q;
+        currentAnswer = q.answer;
+
+        document.getElementById('wrong-practice').style.display = 'block';
+
+        const qDiv = document.getElementById('wrong-question');
+        const optDiv = document.getElementById('wrong-options');
+        const inputArea = document.getElementById('wrong-input-area');
+        const feedback = document.getElementById('wrong-feedback');
+
+        qDiv.textContent = `(${q.type}) [${q.module}] ${q.content}`;
+        optDiv.innerHTML = '';
+        inputArea.innerHTML = '';
+        feedback.textContent = '';
+        feedback.className = '';
+
+        if (q.type === '选择题') {
+            q.options.forEach(opt => {
+                const btn = document.createElement('button');
+                btn.textContent = opt;
+                btn.addEventListener('click', () => {
+                    Array.from(optDiv.children).forEach(c => c.classList.remove('selected'));
+                    btn.classList.add('selected');
+                    inputArea.setAttribute('data-user-answer', opt);
+                });
+                optDiv.appendChild(btn);
+            });
+        } else {
+            const input = document.createElement('input');
+            input.type = 'text';
+            input.placeholder = '在此输入你的答案';
+            inputArea.appendChild(input);
+        }
+
+        document.getElementById('wrong-actions').style.display = 'none';
+    }
+
+    function gotoNextWrongQuestion() {
+        if (!wrongQuestions.length) return;
+        wrongIndex++;
+        if (wrongIndex >= wrongQuestions.length) {
+            wrongIndex = 0;
+            alert('本轮错题已复习完，将从第一题重新开始。');
+        }
+        startWrongPractice();
+    }
+
+    function markWrongMastered(qid) {
+        const item = AppState.wrongBook.find(w => w.qid === qid);
+        if (item) {
+            item.mastered = true;
+            item.lastTime = new Date().toISOString();
+            window.StorageHelper.saveWrongBook();
+        }
+    }
+
+    return {
+        startQuickQuiz
+    };
+})();
