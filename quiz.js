@@ -83,6 +83,30 @@ window.Quiz = (function () {
         prepareQuiz(selected);
     }
 
+    // Start a knowledge-point-aligned practice set (question records carry knowledgePointId).
+    async function startTopicQuiz(topicIds) {
+        let all = AppState.questions || [];
+        if (!all.length) {
+            try {
+                const response = await fetch('questions.json');
+                all = await response.json();
+                AppState.questions = all;
+            } catch (err) {
+                alert('题库读取失败，请刷新页面后重试。');
+                return false;
+            }
+        }
+        const ids = new Set(topicIds || []);
+        const selected = all.filter(q => q.knowledgePointId && ids.has(q.knowledgePointId));
+        if (!selected.length) {
+            alert('今日知识点暂时没有已映射的可交互题。请先复习概念与例题；该知识点已标记为待补题。');
+            return false;
+        }
+        // Keep all mapped questions for today's topics; avoid random unrelated items.
+        prepareQuiz(selected);
+        return true;
+    }
+
     function startQuiz(mod, type, diff) {
         const all = AppState.questions || [];
         let filtered = all;
@@ -125,7 +149,7 @@ window.Quiz = (function () {
         currentAnswer = q.answer;
 
         const qDiv = document.getElementById('quiz-question');
-        qDiv.textContent = `(${q.type}) [${q.module}] ${q.content}`;
+        qDiv.textContent = `(${q.type}) [${q.module}${q.knowledgePointName ? ' · ' + q.knowledgePointName : ''}] ${q.content}`;
 
         const optionsDiv = document.getElementById('quiz-options');
         const inputArea = document.getElementById('quiz-input-area');
@@ -210,6 +234,9 @@ window.Quiz = (function () {
         if (window.Report && typeof window.Report.update === 'function') {
             window.Report.update();
         }
+        if (window.StudyPlan && typeof window.StudyPlan.refresh === 'function') {
+            window.StudyPlan.refresh();
+        }
     }
 
     function compareAnswer(correct, user) {
@@ -241,9 +268,11 @@ window.Quiz = (function () {
     }
 
     function logPractice(qid, correct) {
+        const loggedQuestion = (AppState.questions || []).find(item => item.id === qid);
         const record = {
             qid,
             correct,
+            knowledgePointId: loggedQuestion ? loggedQuestion.knowledgePointId || null : null,
             time: new Date().toISOString()
         };
         AppState.practiceLog.push(record);
@@ -368,7 +397,7 @@ window.Quiz = (function () {
         const inputArea = document.getElementById('wrong-input-area');
         const feedback = document.getElementById('wrong-feedback');
 
-        qDiv.textContent = `(${q.type}) [${q.module}] ${q.content}`;
+        qDiv.textContent = `(${q.type}) [${q.module}${q.knowledgePointName ? ' · ' + q.knowledgePointName : ''}] ${q.content}`;
         optDiv.innerHTML = '';
         inputArea.innerHTML = '';
         feedback.textContent = '';
@@ -415,6 +444,7 @@ window.Quiz = (function () {
     }
 
     return {
-        startQuickQuiz
+        startQuickQuiz,
+        startTopicQuiz
     };
 })();

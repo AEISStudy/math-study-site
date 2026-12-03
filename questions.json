@@ -22,7 +22,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "functions",
+    "knowledgePointId": "functions-02",
+    "knowledgePointName": "定义域和值域",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "f02",
@@ -41,7 +45,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "functions",
+    "knowledgePointId": "functions-01",
+    "knowledgePointName": "函数概念与表示",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "f03",
@@ -66,7 +74,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "functions",
+    "knowledgePointId": "functions-03",
+    "knowledgePointName": "单调性与奇偶性",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "s01",
@@ -85,7 +97,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "sequence",
+    "knowledgePointId": "sequence-01",
+    "knowledgePointName": "等差数列",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "s02",
@@ -110,7 +126,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "sequence",
+    "knowledgePointId": "sequence-02",
+    "knowledgePointName": "等比数列",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "t01",
@@ -129,7 +149,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "trig",
+    "knowledgePointId": "trig-02",
+    "knowledgePointName": "同角三角函数关系与诱导公式",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "t02",
@@ -154,7 +178,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "trig",
+    "knowledgePointId": "trig-04",
+    "knowledgePointName": "三角函数图像与性质",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "v01",
@@ -173,7 +201,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "vectors",
+    "knowledgePointId": "vectors-03",
+    "knowledgePointName": "数量积与夹角",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "g01",
@@ -192,7 +224,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "solid",
+    "knowledgePointId": "solid-05",
+    "knowledgePointName": "多面体体积与表面积",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "a01",
@@ -211,7 +247,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "analytic",
+    "knowledgePointId": "analytic-01",
+    "knowledgePointName": "直线与圆",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "a02",
@@ -236,7 +276,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "analytic",
+    "knowledgePointId": "analytic-01",
+    "knowledgePointName": "直线与圆",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "p01",
@@ -255,7 +299,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "probability",
+    "knowledgePointId": "probability-01",
+    "knowledgePointName": "古典概型与概率性质",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "p02",
@@ -280,7 +328,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "probability",
+    "knowledgePointId": "probability-03",
+    "knowledgePointName": "条件概率",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "c01",
@@ -305,7 +357,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "sets-logic",
+    "knowledgePointId": "sets-logic-01",
+    "knowledgePointName": "集合表示与基本运算",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "i01",
@@ -324,7 +380,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "inequality",
+    "knowledgePointId": "inequality-01",
+    "knowledgePointName": "一元二次不等式",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "i02",
@@ -343,7 +403,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "complex",
+    "knowledgePointId": "complex-02",
+    "knowledgePointName": "共轭复数与模",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "m01",
@@ -362,7 +426,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "counting",
+    "knowledgePointId": "counting-02",
+    "knowledgePointName": "排列与组合",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "d01",
@@ -387,7 +455,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "derivative",
+    "knowledgePointId": "derivative-04",
+    "knowledgePointName": "最值与参数问题",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "n01",
@@ -406,7 +478,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "modeling",
+    "knowledgePointId": "modeling-01",
+    "knowledgePointName": "实际情境建模",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "s03",
@@ -425,7 +501,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "sequence",
+    "knowledgePointId": "sequence-05",
+    "knowledgePointName": "数列求和方法",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "c02",
@@ -450,7 +530,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "sets-logic",
+    "knowledgePointId": "sets-logic-01",
+    "knowledgePointName": "集合表示与基本运算",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "c03",
@@ -475,7 +559,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "sets-logic",
+    "knowledgePointId": "sets-logic-01",
+    "knowledgePointName": "集合表示与基本运算",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "c04",
@@ -500,7 +588,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "sets-logic",
+    "knowledgePointId": "sets-logic-05",
+    "knowledgePointName": "全称量词与存在量词",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "c05",
@@ -525,7 +617,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "sets-logic",
+    "knowledgePointId": "sets-logic-01",
+    "knowledgePointName": "集合表示与基本运算",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "c06",
@@ -550,7 +646,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "sets-logic",
+    "knowledgePointId": "sets-logic-02",
+    "knowledgePointName": "补集与区间",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "c07",
@@ -575,7 +675,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "sets-logic",
+    "knowledgePointId": "sets-logic-04",
+    "knowledgePointName": "充分条件与必要条件",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "c08",
@@ -600,11 +704,15 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "sets-logic",
+    "knowledgePointId": "sets-logic-01",
+    "knowledgePointName": "集合表示与基本运算",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "c09",
-    "module": "集合与逻辑",
+    "module": "不等式与最值",
     "type": "选择题",
     "difficulty": 1,
     "content": "不等式 |x-1|<2 的解集为（ ）。",
@@ -620,12 +728,16 @@
     "sourceType": "原创经典题型",
     "source": "本次整理原创/改编题，非原卷原题",
     "qualityStatus": "答案与解析已按公式复核",
-    "knowledgePoint": "集合与逻辑",
+    "knowledgePoint": "不等式与最值",
     "reviewIntervalDays": [
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "inequality",
+    "knowledgePointId": "inequality-02",
+    "knowledgePointName": "绝对值不等式",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "f04",
@@ -650,7 +762,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "functions",
+    "knowledgePointId": "functions-02",
+    "knowledgePointName": "定义域和值域",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "f05",
@@ -675,7 +791,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "functions",
+    "knowledgePointId": "functions-01",
+    "knowledgePointName": "函数概念与表示",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "f06",
@@ -700,7 +820,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "functions",
+    "knowledgePointId": "functions-04",
+    "knowledgePointName": "周期性与对称性",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "f07",
@@ -725,7 +849,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "functions",
+    "knowledgePointId": "functions-07",
+    "knowledgePointName": "分段函数与抽象函数",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "f08",
@@ -750,7 +878,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "functions",
+    "knowledgePointId": "functions-06",
+    "knowledgePointName": "函数零点与图像",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "f09",
@@ -775,7 +907,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "functions",
+    "knowledgePointId": "functions-02",
+    "knowledgePointName": "定义域和值域",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "f10",
@@ -800,7 +936,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "functions",
+    "knowledgePointId": "functions-06",
+    "knowledgePointName": "函数零点与图像",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "f11",
@@ -825,7 +965,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "functions",
+    "knowledgePointId": "functions-05",
+    "knowledgePointName": "指数函数与对数函数",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "t03",
@@ -850,7 +994,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "trig",
+    "knowledgePointId": "trig-02",
+    "knowledgePointName": "同角三角函数关系与诱导公式",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "t04",
@@ -875,7 +1023,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "trig",
+    "knowledgePointId": "trig-04",
+    "knowledgePointName": "三角函数图像与性质",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "t05",
@@ -900,7 +1052,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "trig",
+    "knowledgePointId": "trig-02",
+    "knowledgePointName": "同角三角函数关系与诱导公式",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "t06",
@@ -925,7 +1081,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "trig",
+    "knowledgePointId": "trig-04",
+    "knowledgePointName": "三角函数图像与性质",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "t07",
@@ -950,7 +1110,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "trig",
+    "knowledgePointId": "trig-01",
+    "knowledgePointName": "任意角与弧度制",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "t08",
@@ -975,7 +1139,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "trig",
+    "knowledgePointId": "trig-02",
+    "knowledgePointName": "同角三角函数关系与诱导公式",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "t09",
@@ -1000,7 +1168,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "trig",
+    "knowledgePointId": "trig-04",
+    "knowledgePointName": "三角函数图像与性质",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "t10",
@@ -1025,7 +1197,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "trig",
+    "knowledgePointId": "trig-02",
+    "knowledgePointName": "同角三角函数关系与诱导公式",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "s04",
@@ -1050,7 +1226,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "sequence",
+    "knowledgePointId": "sequence-01",
+    "knowledgePointName": "等差数列",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "s05",
@@ -1075,7 +1255,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "sequence",
+    "knowledgePointId": "sequence-01",
+    "knowledgePointName": "等差数列",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "s06",
@@ -1100,7 +1284,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "sequence",
+    "knowledgePointId": "sequence-02",
+    "knowledgePointName": "等比数列",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "s07",
@@ -1125,7 +1313,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "sequence",
+    "knowledgePointId": "sequence-01",
+    "knowledgePointName": "等差数列",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "s08",
@@ -1150,7 +1342,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "sequence",
+    "knowledgePointId": "sequence-03",
+    "knowledgePointName": "通项公式与前n项和",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "s09",
@@ -1175,7 +1371,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "sequence",
+    "knowledgePointId": "sequence-02",
+    "knowledgePointName": "等比数列",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "s10",
@@ -1200,7 +1400,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "sequence",
+    "knowledgePointId": "sequence-01",
+    "knowledgePointName": "等差数列",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "s11",
@@ -1225,7 +1429,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "sequence",
+    "knowledgePointId": "sequence-05",
+    "knowledgePointName": "数列求和方法",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "v02",
@@ -1250,7 +1458,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "vectors",
+    "knowledgePointId": "vectors-03",
+    "knowledgePointName": "数量积与夹角",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "v03",
@@ -1275,7 +1487,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "vectors",
+    "knowledgePointId": "vectors-03",
+    "knowledgePointName": "数量积与夹角",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "v04",
@@ -1300,7 +1516,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "vectors",
+    "knowledgePointId": "vectors-03",
+    "knowledgePointName": "数量积与夹角",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "v05",
@@ -1325,7 +1545,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "vectors",
+    "knowledgePointId": "vectors-01",
+    "knowledgePointName": "向量线性运算",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "v06",
@@ -1350,7 +1574,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "vectors",
+    "knowledgePointId": "vectors-02",
+    "knowledgePointName": "坐标表示",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "v07",
@@ -1375,7 +1603,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "vectors",
+    "knowledgePointId": "vectors-03",
+    "knowledgePointName": "数量积与夹角",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "v08",
@@ -1400,7 +1632,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "vectors",
+    "knowledgePointId": "vectors-04",
+    "knowledgePointName": "投影与垂直平行",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "v09",
@@ -1425,7 +1661,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "vectors",
+    "knowledgePointId": "vectors-02",
+    "knowledgePointName": "坐标表示",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "a03",
@@ -1450,7 +1690,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "analytic",
+    "knowledgePointId": "analytic-01",
+    "knowledgePointName": "直线与圆",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "a04",
@@ -1475,7 +1719,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "analytic",
+    "knowledgePointId": "analytic-01",
+    "knowledgePointName": "直线与圆",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "a05",
@@ -1500,7 +1748,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "analytic",
+    "knowledgePointId": "analytic-05",
+    "knowledgePointName": "抛物线",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "a06",
@@ -1525,7 +1777,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "analytic",
+    "knowledgePointId": "analytic-03",
+    "knowledgePointName": "椭圆",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "a07",
@@ -1550,7 +1806,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "analytic",
+    "knowledgePointId": "analytic-04",
+    "knowledgePointName": "双曲线",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "a08",
@@ -1575,7 +1835,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "analytic",
+    "knowledgePointId": "analytic-01",
+    "knowledgePointName": "直线与圆",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "a09",
@@ -1600,7 +1864,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "analytic",
+    "knowledgePointId": "analytic-01",
+    "knowledgePointName": "直线与圆",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "a10",
@@ -1625,7 +1893,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "analytic",
+    "knowledgePointId": "analytic-01",
+    "knowledgePointName": "直线与圆",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "g02",
@@ -1650,7 +1922,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "solid",
+    "knowledgePointId": "solid-03",
+    "knowledgePointName": "空间角与距离",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "g03",
@@ -1675,7 +1951,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "solid",
+    "knowledgePointId": "solid-05",
+    "knowledgePointName": "多面体体积与表面积",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "g04",
@@ -1700,7 +1980,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "solid",
+    "knowledgePointId": "solid-05",
+    "knowledgePointName": "多面体体积与表面积",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "g05",
@@ -1725,7 +2009,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "solid",
+    "knowledgePointId": "solid-06",
+    "knowledgePointName": "球与组合体",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "g06",
@@ -1750,7 +2038,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "solid",
+    "knowledgePointId": "solid-05",
+    "knowledgePointName": "多面体体积与表面积",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "g07",
@@ -1775,7 +2067,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "solid",
+    "knowledgePointId": "solid-05",
+    "knowledgePointName": "多面体体积与表面积",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "g08",
@@ -1800,7 +2096,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "solid",
+    "knowledgePointId": "solid-05",
+    "knowledgePointName": "多面体体积与表面积",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "g09",
@@ -1825,7 +2125,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "solid",
+    "knowledgePointId": "solid-03",
+    "knowledgePointName": "空间角与距离",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "p03",
@@ -1850,11 +2154,15 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "probability",
+    "knowledgePointId": "probability-01",
+    "knowledgePointName": "古典概型与概率性质",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "p04",
-    "module": "概率统计",
+    "module": "计数原理",
     "type": "选择题",
     "difficulty": 1,
     "content": "从5名学生中随机选1名，选中指定学生的概率为（ ）。",
@@ -1870,12 +2178,16 @@
     "sourceType": "原创经典题型",
     "source": "本次整理原创/改编题，非原卷原题",
     "qualityStatus": "答案与解析已按公式复核",
-    "knowledgePoint": "概率统计",
+    "knowledgePoint": "计数原理",
     "reviewIntervalDays": [
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "counting",
+    "knowledgePointId": "counting-02",
+    "knowledgePointName": "排列与组合",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "p05",
@@ -1900,7 +2212,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "probability",
+    "knowledgePointId": "probability-01",
+    "knowledgePointName": "古典概型与概率性质",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "p06",
@@ -1925,7 +2241,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "probability",
+    "knowledgePointId": "probability-05",
+    "knowledgePointName": "数学期望与方差",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "p07",
@@ -1950,7 +2270,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "probability",
+    "knowledgePointId": "probability-02",
+    "knowledgePointName": "互斥与独立事件",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "p08",
@@ -1975,11 +2299,15 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "probability",
+    "knowledgePointId": "probability-06",
+    "knowledgePointName": "统计抽样与估计",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "p09",
-    "module": "概率统计",
+    "module": "计数原理",
     "type": "选择题",
     "difficulty": 2,
     "content": "从4名学生中选2名，选法数为（ ）。",
@@ -1995,12 +2323,16 @@
     "sourceType": "原创经典题型",
     "source": "本次整理原创/改编题，非原卷原题",
     "qualityStatus": "答案与解析已按公式复核",
-    "knowledgePoint": "概率统计",
+    "knowledgePoint": "计数原理",
     "reviewIntervalDays": [
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "counting",
+    "knowledgePointId": "counting-02",
+    "knowledgePointName": "排列与组合",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "p10",
@@ -2025,7 +2357,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "probability",
+    "knowledgePointId": "probability-01",
+    "knowledgePointName": "古典概型与概率性质",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "i03",
@@ -2050,7 +2386,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "inequality",
+    "knowledgePointId": "inequality-01",
+    "knowledgePointName": "一元二次不等式",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "i04",
@@ -2075,7 +2415,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "inequality",
+    "knowledgePointId": "inequality-01",
+    "knowledgePointName": "一元二次不等式",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "i05",
@@ -2100,7 +2444,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "complex",
+    "knowledgePointId": "complex-02",
+    "knowledgePointName": "共轭复数与模",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "i06",
@@ -2125,7 +2473,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "complex",
+    "knowledgePointId": "complex-01",
+    "knowledgePointName": "复数的代数运算",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "i07",
@@ -2150,7 +2502,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "complex",
+    "knowledgePointId": "complex-02",
+    "knowledgePointName": "共轭复数与模",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "i08",
@@ -2175,7 +2531,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "inequality",
+    "knowledgePointId": "inequality-01",
+    "knowledgePointName": "一元二次不等式",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "i09",
@@ -2200,7 +2560,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "inequality",
+    "knowledgePointId": "inequality-03",
+    "knowledgePointName": "基本不等式与最值",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "i10",
@@ -2225,7 +2589,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "complex",
+    "knowledgePointId": "complex-01",
+    "knowledgePointName": "复数的代数运算",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "d02",
@@ -2250,7 +2618,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "derivative",
+    "knowledgePointId": "derivative-01",
+    "knowledgePointName": "导数概念与运算",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "d03",
@@ -2275,7 +2647,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "derivative",
+    "knowledgePointId": "derivative-01",
+    "knowledgePointName": "导数概念与运算",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "d04",
@@ -2300,7 +2676,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "derivative",
+    "knowledgePointId": "derivative-02",
+    "knowledgePointName": "切线方程",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "d05",
@@ -2325,7 +2705,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "derivative",
+    "knowledgePointId": "derivative-06",
+    "knowledgePointName": "导数综合应用",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "d06",
@@ -2350,7 +2734,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "derivative",
+    "knowledgePointId": "derivative-03",
+    "knowledgePointName": "单调性与极值",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "d07",
@@ -2375,7 +2763,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "derivative",
+    "knowledgePointId": "derivative-01",
+    "knowledgePointName": "导数概念与运算",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "d08",
@@ -2400,7 +2792,11 @@
       1,
       3,
       7
-    ]
+    ],
+    "moduleId": "derivative",
+    "knowledgePointId": "derivative-01",
+    "knowledgePointName": "导数概念与运算",
+    "mappingStatus": "初步映射（需逐题人工复核）"
   },
   {
     "id": "d09",
@@ -2421,6 +2817,967 @@
     "source": "本次整理原创/改编题，非原卷原题",
     "qualityStatus": "答案与解析已按公式复核",
     "knowledgePoint": "导数综合",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ],
+    "moduleId": "derivative",
+    "knowledgePointId": "derivative-04",
+    "knowledgePointName": "最值与参数问题",
+    "mappingStatus": "初步映射（需逐题人工复核）"
+  },
+  {
+    "id": "kp001",
+    "module": "集合与逻辑",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "“∀x∈R，x²≥0”的否定是（）。",
+    "options": [
+      "∀x∈R，x²<0",
+      "∃x∈R，x²<0",
+      "∃x∈R，x²≥0",
+      "∀x∈R，x²≤0"
+    ],
+    "answer": "∃x∈R，x²<0",
+    "hint": "本题对应知识点：全称量词与存在量词。先回忆相关定义、公式或基本方法。",
+    "explanation": "全称命题的否定改为存在命题，并否定结论。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "集合与逻辑",
+    "moduleId": "sets-logic",
+    "knowledgePointId": "sets-logic-05",
+    "knowledgePointName": "全称量词与存在量词",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp002",
+    "module": "复数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "复数 z=1+i 在复平面内对应的点是（）。",
+    "options": [
+      "(1,−1)",
+      "(−1,1)",
+      "(1,1)",
+      "(−1,−1)"
+    ],
+    "answer": "(1,1)",
+    "hint": "本题对应知识点：复数的几何意义。先回忆相关定义、公式或基本方法。",
+    "explanation": "复数 a+bi 对应复平面点 (a,b)。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "复数",
+    "moduleId": "complex",
+    "knowledgePointId": "complex-03",
+    "knowledgePointName": "复数的几何意义",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp003",
+    "module": "复数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "方程 z²=−1 在复数范围内的解是（）。",
+    "options": [
+      "z=1",
+      "z=−1",
+      "z=±i",
+      "z=±1"
+    ],
+    "answer": "z=±i",
+    "hint": "本题对应知识点：复数与方程。先回忆相关定义、公式或基本方法。",
+    "explanation": "因为 i²=−1，所以方程的两个根为 i 和 −i。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "复数",
+    "moduleId": "complex",
+    "knowledgePointId": "complex-04",
+    "knowledgePointName": "复数与方程",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp004",
+    "module": "不等式与最值",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "不等式 |x−2|<3 的解集是（）。",
+    "options": [
+      "(−1,5)",
+      "(−∞,−1)∪(5,+∞)",
+      "[−1,5]",
+      "(−3,3)"
+    ],
+    "answer": "(−1,5)",
+    "hint": "本题对应知识点：绝对值不等式。先回忆相关定义、公式或基本方法。",
+    "explanation": "由 −3<x−2<3，得 −1<x<5。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "不等式与最值",
+    "moduleId": "inequality",
+    "knowledgePointId": "inequality-02",
+    "knowledgePointName": "绝对值不等式",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp005",
+    "module": "不等式与最值",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "若 x²+2x+k>0 对任意实数 x 恒成立，则 k 的取值范围是（）。",
+    "options": [
+      "k≥1",
+      "k>1",
+      "k<1",
+      "k≤1"
+    ],
+    "answer": "k>1",
+    "hint": "本题对应知识点：不等式恒成立。先回忆相关定义、公式或基本方法。",
+    "explanation": "x²+2x+k=(x+1)²+k−1，严格大于 0 对所有 x 成立需 k−1>0。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "不等式与最值",
+    "moduleId": "inequality",
+    "knowledgePointId": "inequality-04",
+    "knowledgePointName": "不等式恒成立",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp006",
+    "module": "不等式与最值",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "用数学归纳法证明命题 P(n) 对所有正整数 n 成立，完成归纳步骤时应（）。",
+    "options": [
+      "只验证 n=1",
+      "假设 P(k) 成立，并证明 P(k+1) 成立",
+      "证明 P(1) 不成立",
+      "只证明 P(k) 成立"
+    ],
+    "answer": "假设 P(k) 成立，并证明 P(k+1) 成立",
+    "hint": "本题对应知识点：数学归纳法。先回忆相关定义、公式或基本方法。",
+    "explanation": "数学归纳法需要先验证基础情形，再在归纳假设下证明下一步。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "不等式与最值",
+    "moduleId": "inequality",
+    "knowledgePointId": "inequality-05",
+    "knowledgePointName": "数学归纳法",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp007",
+    "module": "三角函数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "sin²x+cos²x 的值恒为（）。",
+    "options": [
+      "0",
+      "1",
+      "sin 2x",
+      "2"
+    ],
+    "answer": "1",
+    "hint": "本题对应知识点：三角恒等变换。先回忆相关定义、公式或基本方法。",
+    "explanation": "由三角函数基本恒等式 sin²x+cos²x=1。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "三角函数",
+    "moduleId": "trig",
+    "knowledgePointId": "trig-03",
+    "knowledgePointName": "三角恒等变换",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp008",
+    "module": "三角函数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "在△ABC中，a=4，A=30°，外接圆半径 R=（）。",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "√3"
+    ],
+    "answer": "4",
+    "hint": "本题对应知识点：正弦定理与余弦定理。先回忆相关定义、公式或基本方法。",
+    "explanation": "正弦定理扩展形式 a/sin A=2R，故 4/(1/2)=2R，R=4。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "三角函数",
+    "moduleId": "trig",
+    "knowledgePointId": "trig-05",
+    "knowledgePointName": "正弦定理与余弦定理",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp009",
+    "module": "三角函数",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "两边长分别为 3、4，夹角为 90° 的三角形面积为（）。",
+    "options": [
+      "7",
+      "12",
+      "6",
+      "3"
+    ],
+    "answer": "6",
+    "hint": "本题对应知识点：三角形面积与综合应用。先回忆相关定义、公式或基本方法。",
+    "explanation": "三角形面积为 1/2 ab sin C=1/2×3×4×1=6。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "三角函数",
+    "moduleId": "trig",
+    "knowledgePointId": "trig-06",
+    "knowledgePointName": "三角形面积与综合应用",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp010",
+    "module": "数列",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "数列满足 a₁=1，aₙ₊₁=aₙ+2，则 a₄=（）。",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": "7",
+    "hint": "本题对应知识点：递推数列。先回忆相关定义、公式或基本方法。",
+    "explanation": "依次为 1、3、5、7。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "数列",
+    "moduleId": "sequence",
+    "knowledgePointId": "sequence-04",
+    "knowledgePointName": "递推数列",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp011",
+    "module": "数列",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "若 aₙ=n，则满足 aₙ>5 的最小正整数 n 是（）。",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": "6",
+    "hint": "本题对应知识点：数列与不等式综合。先回忆相关定义、公式或基本方法。",
+    "explanation": "aₙ=n，n>5 的最小正整数为 6。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "数列",
+    "moduleId": "sequence",
+    "knowledgePointId": "sequence-06",
+    "knowledgePointName": "数列与不等式综合",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp012",
+    "module": "平面向量",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "A(0,0)、B(1,0)、C(0,1)，△ABC 的面积为（）。",
+    "options": [
+      "1",
+      "1/2",
+      "2",
+      "√2"
+    ],
+    "answer": "1/2",
+    "hint": "本题对应知识点：向量在几何中的应用。先回忆相关定义、公式或基本方法。",
+    "explanation": "以 AB 为底，点 C 到 x 轴距离为 1，面积为 1/2。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "平面向量",
+    "moduleId": "vectors",
+    "knowledgePointId": "vectors-05",
+    "knowledgePointName": "向量在几何中的应用",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp013",
+    "module": "立体几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "两条不同的平行平面（）。",
+    "options": [
+      "一定相交",
+      "没有公共点",
+      "一定垂直",
+      "只有一个公共点"
+    ],
+    "answer": "没有公共点",
+    "hint": "本题对应知识点：空间点线面位置关系。先回忆相关定义、公式或基本方法。",
+    "explanation": "空间中两条不同的平行平面没有公共点。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "立体几何",
+    "moduleId": "solid",
+    "knowledgePointId": "solid-01",
+    "knowledgePointName": "空间点线面位置关系",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp014",
+    "module": "立体几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "若直线 l 垂直于平面内两条相交直线，则 l 与该平面（）。",
+    "options": [
+      "平行",
+      "垂直",
+      "在平面内",
+      "无法判断"
+    ],
+    "answer": "垂直",
+    "hint": "本题对应知识点：平行与垂直证明。先回忆相关定义、公式或基本方法。",
+    "explanation": "直线垂直于平面内两条相交直线，是判定线面垂直的常用定理。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "立体几何",
+    "moduleId": "solid",
+    "knowledgePointId": "solid-02",
+    "knowledgePointName": "平行与垂直证明",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp015",
+    "module": "立体几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "空间中 A(1,0,2)，B(3,2,5)，则向量 AB=（）。",
+    "options": [
+      "(2,2,3)",
+      "(4,2,7)",
+      "(−2,−2,−3)",
+      "(2,−2,3)"
+    ],
+    "answer": "(2,2,3)",
+    "hint": "本题对应知识点：空间向量与坐标法。先回忆相关定义、公式或基本方法。",
+    "explanation": "向量 AB=B−A=(3−1,2−0,5−2)。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "立体几何",
+    "moduleId": "solid",
+    "knowledgePointId": "solid-04",
+    "knowledgePointName": "空间向量与坐标法",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp016",
+    "module": "解析几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "椭圆 x²/9+y²/4=1 的焦点坐标是（）。",
+    "options": [
+      "(±3,0)",
+      "(0,±2)",
+      "(±√5,0)",
+      "(0,±√5)"
+    ],
+    "answer": "(±√5,0)",
+    "hint": "本题对应知识点：圆锥曲线定义与标准方程。先回忆相关定义、公式或基本方法。",
+    "explanation": "a²=9，b²=4，c²=a²−b²=5，焦点在 x 轴上。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "解析几何",
+    "moduleId": "analytic",
+    "knowledgePointId": "analytic-02",
+    "knowledgePointName": "圆锥曲线定义与标准方程",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp017",
+    "module": "解析几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "抛物线 y²=4x 在 x=1 处的竖直弦长为（）。",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "√2"
+    ],
+    "answer": "4",
+    "hint": "本题对应知识点：弦长与焦点弦。先回忆相关定义、公式或基本方法。",
+    "explanation": "令 x=1，得 y²=4，y=±2，弦长为 4。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "解析几何",
+    "moduleId": "analytic",
+    "knowledgePointId": "analytic-06",
+    "knowledgePointName": "弦长与焦点弦",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp018",
+    "module": "解析几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "到点 A、B 距离相等的点 P 的轨迹是线段 AB 的（）。",
+    "options": [
+      "中线",
+      "垂直平分线",
+      "角平分线",
+      "平行线"
+    ],
+    "answer": "垂直平分线",
+    "hint": "本题对应知识点：轨迹与定点定值。先回忆相关定义、公式或基本方法。",
+    "explanation": "平面内到两定点距离相等的点的轨迹为线段的垂直平分线。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "解析几何",
+    "moduleId": "analytic",
+    "knowledgePointId": "analytic-07",
+    "knowledgePointName": "轨迹与定点定值",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp019",
+    "module": "解析几何",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "圆 x²+y²=1 与直线 y=1 的位置关系是（）。",
+    "options": [
+      "相离",
+      "相交于两点",
+      "相切",
+      "直线在圆内"
+    ],
+    "answer": "相切",
+    "hint": "本题对应知识点：解析几何综合。先回忆相关定义、公式或基本方法。",
+    "explanation": "圆心到直线 y=1 的距离为 1，等于半径，故相切。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "解析几何",
+    "moduleId": "analytic",
+    "knowledgePointId": "analytic-08",
+    "knowledgePointName": "解析几何综合",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp020",
+    "module": "计数原理",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "有 3 件不同上衣和 2 条不同裤子，搭配一套衣服有（）。",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "9"
+    ],
+    "answer": "6",
+    "hint": "本题对应知识点：分类与分步计数。先回忆相关定义、公式或基本方法。",
+    "explanation": "每件上衣有 2 种裤子搭配，按分步计数为 3×2=6。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "计数原理",
+    "moduleId": "counting",
+    "knowledgePointId": "counting-01",
+    "knowledgePointName": "分类与分步计数",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp021",
+    "module": "计数原理",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "(1+x)⁴ 展开式中 x² 的系数是（）。",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "answer": "6",
+    "hint": "本题对应知识点：二项式定理。先回忆相关定义、公式或基本方法。",
+    "explanation": "二项式系数 C(4,2)=6。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "计数原理",
+    "moduleId": "counting",
+    "knowledgePointId": "counting-03",
+    "knowledgePointName": "二项式定理",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp022",
+    "module": "计数原理",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "4 名学生中选 2 名，若必须选中学生甲，选法数为（）。",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": "3",
+    "hint": "本题对应知识点：计数模型与限制条件。先回忆相关定义、公式或基本方法。",
+    "explanation": "甲已确定，再从其余 3 人中选 1 人，共 3 种。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "计数原理",
+    "moduleId": "counting",
+    "knowledgePointId": "counting-04",
+    "knowledgePointName": "计数模型与限制条件",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp023",
+    "module": "概率统计",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "随机变量 X 取 0、1，且 P(X=0)=0.4，P(X=1)=0.6，则 E(X)=（）。",
+    "options": [
+      "0.4",
+      "0.5",
+      "0.6",
+      "1"
+    ],
+    "answer": "0.6",
+    "hint": "本题对应知识点：随机变量与分布列。先回忆相关定义、公式或基本方法。",
+    "explanation": "E(X)=0×0.4+1×0.6=0.6。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "概率统计",
+    "moduleId": "probability",
+    "knowledgePointId": "probability-04",
+    "knowledgePointName": "随机变量与分布列",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp024",
+    "module": "概率统计",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "标准正态分布随机变量 Z 满足 P(Z<0)=（）。",
+    "options": [
+      "0",
+      "0.25",
+      "0.5",
+      "1"
+    ],
+    "answer": "0.5",
+    "hint": "本题对应知识点：正态分布。先回忆相关定义、公式或基本方法。",
+    "explanation": "标准正态分布关于 0 对称，左半边概率为 0.5。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "概率统计",
+    "moduleId": "probability",
+    "knowledgePointId": "probability-07",
+    "knowledgePointName": "正态分布",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp025",
+    "module": "导数综合",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "对任意实数 x，x²−2x 的最小值为 −1，因此 x²−2x≥−1 的等号在（）。",
+    "options": [
+      "x=−1",
+      "x=0",
+      "x=1",
+      "x=2"
+    ],
+    "answer": "x=1",
+    "hint": "本题对应知识点：零点与不等式证明。先回忆相关定义、公式或基本方法。",
+    "explanation": "配方 x²−2x=(x−1)²−1，等号在 x=1 成立。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "导数综合",
+    "moduleId": "derivative",
+    "knowledgePointId": "derivative-05",
+    "knowledgePointName": "零点与不等式证明",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp026",
+    "module": "数学建模",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "某线性模型 y=2x+3，当 x=4 时，预测值 y=（）。",
+    "options": [
+      "7",
+      "8",
+      "11",
+      "12"
+    ],
+    "answer": "11",
+    "hint": "本题对应知识点：函数模型。先回忆相关定义、公式或基本方法。",
+    "explanation": "代入模型 y=2×4+3=11。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "数学建模",
+    "moduleId": "modeling",
+    "knowledgePointId": "modeling-02",
+    "knowledgePointName": "函数模型",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp027",
+    "module": "数学建模",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "某班 3 名学生成绩为 70、80、90，平均成绩为（）。",
+    "options": [
+      "75",
+      "80",
+      "85",
+      "90"
+    ],
+    "answer": "80",
+    "hint": "本题对应知识点：概率统计模型。先回忆相关定义、公式或基本方法。",
+    "explanation": "平均数=(70+80+90)/3=80。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "数学建模",
+    "moduleId": "modeling",
+    "knowledgePointId": "modeling-03",
+    "knowledgePointName": "概率统计模型",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp028",
+    "module": "数学建模",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "周长为 20 的矩形中，面积最大时矩形是（）。",
+    "options": [
+      "长 6 宽 4",
+      "长 8 宽 2",
+      "长 5 宽 5",
+      "长 9 宽 1"
+    ],
+    "answer": "长 5 宽 5",
+    "hint": "本题对应知识点：优化问题。先回忆相关定义、公式或基本方法。",
+    "explanation": "固定周长矩形面积在正方形时最大，边长为 20/4=5。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "数学建模",
+    "moduleId": "modeling",
+    "knowledgePointId": "modeling-04",
+    "knowledgePointName": "优化问题",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp029",
+    "module": "数学建模",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "观察数列 2，4，8，16，…，若每项都是前一项的 2 倍，则下一项是（）。",
+    "options": [
+      "18",
+      "24",
+      "30",
+      "32"
+    ],
+    "answer": "32",
+    "hint": "本题对应知识点：数学探究与综合题。先回忆相关定义、公式或基本方法。",
+    "explanation": "按给定规律，下一项为 16×2=32。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "数学建模",
+    "moduleId": "modeling",
+    "knowledgePointId": "modeling-05",
+    "knowledgePointName": "数学探究与综合题",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp030",
+    "module": "代数与多项式",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "(x+2)(x−3) 展开后是（）。",
+    "options": [
+      "x²+x−6",
+      "x²−x−6",
+      "x²−5x+6",
+      "x²−6"
+    ],
+    "answer": "x²−x−6",
+    "hint": "本题对应知识点：多项式运算。先回忆相关定义、公式或基本方法。",
+    "explanation": "展开得 x²−3x+2x−6=x²−x−6。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "代数与多项式",
+    "moduleId": "algebra",
+    "knowledgePointId": "algebra-01",
+    "knowledgePointName": "多项式运算",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp031",
+    "module": "代数与多项式",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "多项式 P(x)=x²+3x+2 除以 x−1 的余数是（）。",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": "6",
+    "hint": "本题对应知识点：余式与因式定理。先回忆相关定义、公式或基本方法。",
+    "explanation": "余式定理：余数为 P(1)=1+3+2=6。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "代数与多项式",
+    "moduleId": "algebra",
+    "knowledgePointId": "algebra-02",
+    "knowledgePointName": "余式与因式定理",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp032",
+    "module": "代数与多项式",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "方程 x²−5x+6=0 的两根之和与积分别是（）。",
+    "options": [
+      "5，6",
+      "−5，6",
+      "5，−6",
+      "−5，−6"
+    ],
+    "answer": "5，6",
+    "hint": "本题对应知识点：方程与根的关系。先回忆相关定义、公式或基本方法。",
+    "explanation": "由韦达定理，两根之和为 5，积为 6。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "代数与多项式",
+    "moduleId": "algebra",
+    "knowledgePointId": "algebra-03",
+    "knowledgePointName": "方程与根的关系",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
+    "reviewIntervalDays": [
+      1,
+      3,
+      7
+    ]
+  },
+  {
+    "id": "kp033",
+    "module": "集合与逻辑",
+    "type": "选择题",
+    "difficulty": 1,
+    "content": "命题“x>2”的否定是（）。",
+    "options": [
+      "x<2",
+      "x≤2",
+      "x≥2",
+      "x=2"
+    ],
+    "answer": "x≤2",
+    "hint": "命题的否定要覆盖原命题不成立的全部情况。",
+    "explanation": "x>2 不成立时为 x≤2。",
+    "sourceType": "原创基础覆盖题（V2.4）",
+    "source": "按考试大纲子知识点编写的基础检测题",
+    "qualityStatus": "新增基础覆盖题；需人工审校与试做",
+    "knowledgePoint": "集合与逻辑",
+    "moduleId": "sets-logic",
+    "knowledgePointId": "sets-logic-03",
+    "knowledgePointName": "命题及其否定",
+    "mappingStatus": "直接按目标子知识点编写（待人工审校）",
     "reviewIntervalDays": [
       1,
       3,

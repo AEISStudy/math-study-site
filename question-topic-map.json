@@ -1,0 +1,1072 @@
+{
+  "version": "v2.4",
+  "questionCount": 133,
+  "knowledgePointCount": 77,
+  "coverageSummary": "当前草稿知识树的77个子知识点均至少有1道互动题作为基础覆盖；题量与难度不均衡，映射需人工审校。",
+  "mapping": [
+    {
+      "questionId": "f01",
+      "moduleId": "functions",
+      "moduleName": "函数",
+      "knowledgePoint": "定义域和值域",
+      "knowledgePointId": "functions-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "f02",
+      "moduleId": "functions",
+      "moduleName": "函数",
+      "knowledgePoint": "函数概念与表示",
+      "knowledgePointId": "functions-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "f03",
+      "moduleId": "functions",
+      "moduleName": "函数",
+      "knowledgePoint": "单调性与奇偶性",
+      "knowledgePointId": "functions-03",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "s01",
+      "moduleId": "sequence",
+      "moduleName": "数列",
+      "knowledgePoint": "等差数列",
+      "knowledgePointId": "sequence-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "s02",
+      "moduleId": "sequence",
+      "moduleName": "数列",
+      "knowledgePoint": "等比数列",
+      "knowledgePointId": "sequence-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "t01",
+      "moduleId": "trig",
+      "moduleName": "三角函数与解三角形",
+      "knowledgePoint": "同角三角函数关系与诱导公式",
+      "knowledgePointId": "trig-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "t02",
+      "moduleId": "trig",
+      "moduleName": "三角函数与解三角形",
+      "knowledgePoint": "三角函数图像与性质",
+      "knowledgePointId": "trig-04",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "v01",
+      "moduleId": "vectors",
+      "moduleName": "平面向量",
+      "knowledgePoint": "数量积与夹角",
+      "knowledgePointId": "vectors-03",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "g01",
+      "moduleId": "solid",
+      "moduleName": "立体几何与空间向量",
+      "knowledgePoint": "多面体体积与表面积",
+      "knowledgePointId": "solid-05",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "a01",
+      "moduleId": "analytic",
+      "moduleName": "平面解析几何",
+      "knowledgePoint": "直线与圆",
+      "knowledgePointId": "analytic-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "a02",
+      "moduleId": "analytic",
+      "moduleName": "平面解析几何",
+      "knowledgePoint": "直线与圆",
+      "knowledgePointId": "analytic-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "p01",
+      "moduleId": "probability",
+      "moduleName": "概率与统计",
+      "knowledgePoint": "古典概型与概率性质",
+      "knowledgePointId": "probability-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "p02",
+      "moduleId": "probability",
+      "moduleName": "概率与统计",
+      "knowledgePoint": "条件概率",
+      "knowledgePointId": "probability-03",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "c01",
+      "moduleId": "sets-logic",
+      "moduleName": "集合与常用逻辑用语",
+      "knowledgePoint": "集合表示与基本运算",
+      "knowledgePointId": "sets-logic-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "i01",
+      "moduleId": "inequality",
+      "moduleName": "不等式与数学工具",
+      "knowledgePoint": "一元二次不等式",
+      "knowledgePointId": "inequality-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "i02",
+      "moduleId": "complex",
+      "moduleName": "复数",
+      "knowledgePoint": "共轭复数与模",
+      "knowledgePointId": "complex-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "m01",
+      "moduleId": "counting",
+      "moduleName": "计数原理与二项式",
+      "knowledgePoint": "排列与组合",
+      "knowledgePointId": "counting-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "d01",
+      "moduleId": "derivative",
+      "moduleName": "导数及其应用",
+      "knowledgePoint": "最值与参数问题",
+      "knowledgePointId": "derivative-04",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "n01",
+      "moduleId": "modeling",
+      "moduleName": "数学建模与综合探究",
+      "knowledgePoint": "实际情境建模",
+      "knowledgePointId": "modeling-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "s03",
+      "moduleId": "sequence",
+      "moduleName": "数列",
+      "knowledgePoint": "数列求和方法",
+      "knowledgePointId": "sequence-05",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "c02",
+      "moduleId": "sets-logic",
+      "moduleName": "集合与常用逻辑用语",
+      "knowledgePoint": "集合表示与基本运算",
+      "knowledgePointId": "sets-logic-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "c03",
+      "moduleId": "sets-logic",
+      "moduleName": "集合与常用逻辑用语",
+      "knowledgePoint": "集合表示与基本运算",
+      "knowledgePointId": "sets-logic-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "c04",
+      "moduleId": "sets-logic",
+      "moduleName": "集合与常用逻辑用语",
+      "knowledgePoint": "全称量词与存在量词",
+      "knowledgePointId": "sets-logic-05",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "c05",
+      "moduleId": "sets-logic",
+      "moduleName": "集合与常用逻辑用语",
+      "knowledgePoint": "集合表示与基本运算",
+      "knowledgePointId": "sets-logic-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "c06",
+      "moduleId": "sets-logic",
+      "moduleName": "集合与常用逻辑用语",
+      "knowledgePoint": "补集与区间",
+      "knowledgePointId": "sets-logic-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "c07",
+      "moduleId": "sets-logic",
+      "moduleName": "集合与常用逻辑用语",
+      "knowledgePoint": "充分条件与必要条件",
+      "knowledgePointId": "sets-logic-04",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "c08",
+      "moduleId": "sets-logic",
+      "moduleName": "集合与常用逻辑用语",
+      "knowledgePoint": "集合表示与基本运算",
+      "knowledgePointId": "sets-logic-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "c09",
+      "moduleId": "inequality",
+      "moduleName": "不等式与数学工具",
+      "knowledgePoint": "绝对值不等式",
+      "knowledgePointId": "inequality-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "f04",
+      "moduleId": "functions",
+      "moduleName": "函数",
+      "knowledgePoint": "定义域和值域",
+      "knowledgePointId": "functions-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "f05",
+      "moduleId": "functions",
+      "moduleName": "函数",
+      "knowledgePoint": "函数概念与表示",
+      "knowledgePointId": "functions-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "f06",
+      "moduleId": "functions",
+      "moduleName": "函数",
+      "knowledgePoint": "周期性与对称性",
+      "knowledgePointId": "functions-04",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "f07",
+      "moduleId": "functions",
+      "moduleName": "函数",
+      "knowledgePoint": "分段函数与抽象函数",
+      "knowledgePointId": "functions-07",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "f08",
+      "moduleId": "functions",
+      "moduleName": "函数",
+      "knowledgePoint": "函数零点与图像",
+      "knowledgePointId": "functions-06",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "f09",
+      "moduleId": "functions",
+      "moduleName": "函数",
+      "knowledgePoint": "定义域和值域",
+      "knowledgePointId": "functions-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "f10",
+      "moduleId": "functions",
+      "moduleName": "函数",
+      "knowledgePoint": "函数零点与图像",
+      "knowledgePointId": "functions-06",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "f11",
+      "moduleId": "functions",
+      "moduleName": "函数",
+      "knowledgePoint": "指数函数与对数函数",
+      "knowledgePointId": "functions-05",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "t03",
+      "moduleId": "trig",
+      "moduleName": "三角函数与解三角形",
+      "knowledgePoint": "同角三角函数关系与诱导公式",
+      "knowledgePointId": "trig-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "t04",
+      "moduleId": "trig",
+      "moduleName": "三角函数与解三角形",
+      "knowledgePoint": "三角函数图像与性质",
+      "knowledgePointId": "trig-04",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "t05",
+      "moduleId": "trig",
+      "moduleName": "三角函数与解三角形",
+      "knowledgePoint": "同角三角函数关系与诱导公式",
+      "knowledgePointId": "trig-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "t06",
+      "moduleId": "trig",
+      "moduleName": "三角函数与解三角形",
+      "knowledgePoint": "三角函数图像与性质",
+      "knowledgePointId": "trig-04",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "t07",
+      "moduleId": "trig",
+      "moduleName": "三角函数与解三角形",
+      "knowledgePoint": "任意角与弧度制",
+      "knowledgePointId": "trig-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "t08",
+      "moduleId": "trig",
+      "moduleName": "三角函数与解三角形",
+      "knowledgePoint": "同角三角函数关系与诱导公式",
+      "knowledgePointId": "trig-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "t09",
+      "moduleId": "trig",
+      "moduleName": "三角函数与解三角形",
+      "knowledgePoint": "三角函数图像与性质",
+      "knowledgePointId": "trig-04",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "t10",
+      "moduleId": "trig",
+      "moduleName": "三角函数与解三角形",
+      "knowledgePoint": "同角三角函数关系与诱导公式",
+      "knowledgePointId": "trig-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "s04",
+      "moduleId": "sequence",
+      "moduleName": "数列",
+      "knowledgePoint": "等差数列",
+      "knowledgePointId": "sequence-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "s05",
+      "moduleId": "sequence",
+      "moduleName": "数列",
+      "knowledgePoint": "等差数列",
+      "knowledgePointId": "sequence-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "s06",
+      "moduleId": "sequence",
+      "moduleName": "数列",
+      "knowledgePoint": "等比数列",
+      "knowledgePointId": "sequence-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "s07",
+      "moduleId": "sequence",
+      "moduleName": "数列",
+      "knowledgePoint": "等差数列",
+      "knowledgePointId": "sequence-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "s08",
+      "moduleId": "sequence",
+      "moduleName": "数列",
+      "knowledgePoint": "通项公式与前n项和",
+      "knowledgePointId": "sequence-03",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "s09",
+      "moduleId": "sequence",
+      "moduleName": "数列",
+      "knowledgePoint": "等比数列",
+      "knowledgePointId": "sequence-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "s10",
+      "moduleId": "sequence",
+      "moduleName": "数列",
+      "knowledgePoint": "等差数列",
+      "knowledgePointId": "sequence-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "s11",
+      "moduleId": "sequence",
+      "moduleName": "数列",
+      "knowledgePoint": "数列求和方法",
+      "knowledgePointId": "sequence-05",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "v02",
+      "moduleId": "vectors",
+      "moduleName": "平面向量",
+      "knowledgePoint": "数量积与夹角",
+      "knowledgePointId": "vectors-03",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "v03",
+      "moduleId": "vectors",
+      "moduleName": "平面向量",
+      "knowledgePoint": "数量积与夹角",
+      "knowledgePointId": "vectors-03",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "v04",
+      "moduleId": "vectors",
+      "moduleName": "平面向量",
+      "knowledgePoint": "数量积与夹角",
+      "knowledgePointId": "vectors-03",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "v05",
+      "moduleId": "vectors",
+      "moduleName": "平面向量",
+      "knowledgePoint": "向量线性运算",
+      "knowledgePointId": "vectors-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "v06",
+      "moduleId": "vectors",
+      "moduleName": "平面向量",
+      "knowledgePoint": "坐标表示",
+      "knowledgePointId": "vectors-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "v07",
+      "moduleId": "vectors",
+      "moduleName": "平面向量",
+      "knowledgePoint": "数量积与夹角",
+      "knowledgePointId": "vectors-03",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "v08",
+      "moduleId": "vectors",
+      "moduleName": "平面向量",
+      "knowledgePoint": "投影与垂直平行",
+      "knowledgePointId": "vectors-04",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "v09",
+      "moduleId": "vectors",
+      "moduleName": "平面向量",
+      "knowledgePoint": "坐标表示",
+      "knowledgePointId": "vectors-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "a03",
+      "moduleId": "analytic",
+      "moduleName": "平面解析几何",
+      "knowledgePoint": "直线与圆",
+      "knowledgePointId": "analytic-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "a04",
+      "moduleId": "analytic",
+      "moduleName": "平面解析几何",
+      "knowledgePoint": "直线与圆",
+      "knowledgePointId": "analytic-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "a05",
+      "moduleId": "analytic",
+      "moduleName": "平面解析几何",
+      "knowledgePoint": "抛物线",
+      "knowledgePointId": "analytic-05",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "a06",
+      "moduleId": "analytic",
+      "moduleName": "平面解析几何",
+      "knowledgePoint": "椭圆",
+      "knowledgePointId": "analytic-03",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "a07",
+      "moduleId": "analytic",
+      "moduleName": "平面解析几何",
+      "knowledgePoint": "双曲线",
+      "knowledgePointId": "analytic-04",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "a08",
+      "moduleId": "analytic",
+      "moduleName": "平面解析几何",
+      "knowledgePoint": "直线与圆",
+      "knowledgePointId": "analytic-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "a09",
+      "moduleId": "analytic",
+      "moduleName": "平面解析几何",
+      "knowledgePoint": "直线与圆",
+      "knowledgePointId": "analytic-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "a10",
+      "moduleId": "analytic",
+      "moduleName": "平面解析几何",
+      "knowledgePoint": "直线与圆",
+      "knowledgePointId": "analytic-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "g02",
+      "moduleId": "solid",
+      "moduleName": "立体几何与空间向量",
+      "knowledgePoint": "空间角与距离",
+      "knowledgePointId": "solid-03",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "g03",
+      "moduleId": "solid",
+      "moduleName": "立体几何与空间向量",
+      "knowledgePoint": "多面体体积与表面积",
+      "knowledgePointId": "solid-05",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "g04",
+      "moduleId": "solid",
+      "moduleName": "立体几何与空间向量",
+      "knowledgePoint": "多面体体积与表面积",
+      "knowledgePointId": "solid-05",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "g05",
+      "moduleId": "solid",
+      "moduleName": "立体几何与空间向量",
+      "knowledgePoint": "球与组合体",
+      "knowledgePointId": "solid-06",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "g06",
+      "moduleId": "solid",
+      "moduleName": "立体几何与空间向量",
+      "knowledgePoint": "多面体体积与表面积",
+      "knowledgePointId": "solid-05",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "g07",
+      "moduleId": "solid",
+      "moduleName": "立体几何与空间向量",
+      "knowledgePoint": "多面体体积与表面积",
+      "knowledgePointId": "solid-05",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "g08",
+      "moduleId": "solid",
+      "moduleName": "立体几何与空间向量",
+      "knowledgePoint": "多面体体积与表面积",
+      "knowledgePointId": "solid-05",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "g09",
+      "moduleId": "solid",
+      "moduleName": "立体几何与空间向量",
+      "knowledgePoint": "空间角与距离",
+      "knowledgePointId": "solid-03",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "p03",
+      "moduleId": "probability",
+      "moduleName": "概率与统计",
+      "knowledgePoint": "古典概型与概率性质",
+      "knowledgePointId": "probability-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "p04",
+      "moduleId": "counting",
+      "moduleName": "计数原理与二项式",
+      "knowledgePoint": "排列与组合",
+      "knowledgePointId": "counting-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "p05",
+      "moduleId": "probability",
+      "moduleName": "概率与统计",
+      "knowledgePoint": "古典概型与概率性质",
+      "knowledgePointId": "probability-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "p06",
+      "moduleId": "probability",
+      "moduleName": "概率与统计",
+      "knowledgePoint": "数学期望与方差",
+      "knowledgePointId": "probability-05",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "p07",
+      "moduleId": "probability",
+      "moduleName": "概率与统计",
+      "knowledgePoint": "互斥与独立事件",
+      "knowledgePointId": "probability-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "p08",
+      "moduleId": "probability",
+      "moduleName": "概率与统计",
+      "knowledgePoint": "统计抽样与估计",
+      "knowledgePointId": "probability-06",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "p09",
+      "moduleId": "counting",
+      "moduleName": "计数原理与二项式",
+      "knowledgePoint": "排列与组合",
+      "knowledgePointId": "counting-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "p10",
+      "moduleId": "probability",
+      "moduleName": "概率与统计",
+      "knowledgePoint": "古典概型与概率性质",
+      "knowledgePointId": "probability-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "i03",
+      "moduleId": "inequality",
+      "moduleName": "不等式与数学工具",
+      "knowledgePoint": "一元二次不等式",
+      "knowledgePointId": "inequality-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "i04",
+      "moduleId": "inequality",
+      "moduleName": "不等式与数学工具",
+      "knowledgePoint": "一元二次不等式",
+      "knowledgePointId": "inequality-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "i05",
+      "moduleId": "complex",
+      "moduleName": "复数",
+      "knowledgePoint": "共轭复数与模",
+      "knowledgePointId": "complex-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "i06",
+      "moduleId": "complex",
+      "moduleName": "复数",
+      "knowledgePoint": "复数的代数运算",
+      "knowledgePointId": "complex-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "i07",
+      "moduleId": "complex",
+      "moduleName": "复数",
+      "knowledgePoint": "共轭复数与模",
+      "knowledgePointId": "complex-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "i08",
+      "moduleId": "inequality",
+      "moduleName": "不等式与数学工具",
+      "knowledgePoint": "一元二次不等式",
+      "knowledgePointId": "inequality-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "i09",
+      "moduleId": "inequality",
+      "moduleName": "不等式与数学工具",
+      "knowledgePoint": "基本不等式与最值",
+      "knowledgePointId": "inequality-03",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "i10",
+      "moduleId": "complex",
+      "moduleName": "复数",
+      "knowledgePoint": "复数的代数运算",
+      "knowledgePointId": "complex-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "d02",
+      "moduleId": "derivative",
+      "moduleName": "导数及其应用",
+      "knowledgePoint": "导数概念与运算",
+      "knowledgePointId": "derivative-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "d03",
+      "moduleId": "derivative",
+      "moduleName": "导数及其应用",
+      "knowledgePoint": "导数概念与运算",
+      "knowledgePointId": "derivative-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "d04",
+      "moduleId": "derivative",
+      "moduleName": "导数及其应用",
+      "knowledgePoint": "切线方程",
+      "knowledgePointId": "derivative-02",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "d05",
+      "moduleId": "derivative",
+      "moduleName": "导数及其应用",
+      "knowledgePoint": "导数综合应用",
+      "knowledgePointId": "derivative-06",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "d06",
+      "moduleId": "derivative",
+      "moduleName": "导数及其应用",
+      "knowledgePoint": "单调性与极值",
+      "knowledgePointId": "derivative-03",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "d07",
+      "moduleId": "derivative",
+      "moduleName": "导数及其应用",
+      "knowledgePoint": "导数概念与运算",
+      "knowledgePointId": "derivative-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "d08",
+      "moduleId": "derivative",
+      "moduleName": "导数及其应用",
+      "knowledgePoint": "导数概念与运算",
+      "knowledgePointId": "derivative-01",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "d09",
+      "moduleId": "derivative",
+      "moduleName": "导数及其应用",
+      "knowledgePoint": "最值与参数问题",
+      "knowledgePointId": "derivative-04",
+      "mappingStatus": "初步映射（需逐题人工复核）"
+    },
+    {
+      "questionId": "kp001",
+      "moduleId": "sets-logic",
+      "moduleName": "集合与常用逻辑用语",
+      "knowledgePoint": "全称量词与存在量词",
+      "knowledgePointId": "sets-logic-05",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp002",
+      "moduleId": "complex",
+      "moduleName": "复数",
+      "knowledgePoint": "复数的几何意义",
+      "knowledgePointId": "complex-03",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp003",
+      "moduleId": "complex",
+      "moduleName": "复数",
+      "knowledgePoint": "复数与方程",
+      "knowledgePointId": "complex-04",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp004",
+      "moduleId": "inequality",
+      "moduleName": "不等式与数学工具",
+      "knowledgePoint": "绝对值不等式",
+      "knowledgePointId": "inequality-02",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp005",
+      "moduleId": "inequality",
+      "moduleName": "不等式与数学工具",
+      "knowledgePoint": "不等式恒成立",
+      "knowledgePointId": "inequality-04",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp006",
+      "moduleId": "inequality",
+      "moduleName": "不等式与数学工具",
+      "knowledgePoint": "数学归纳法",
+      "knowledgePointId": "inequality-05",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp007",
+      "moduleId": "trig",
+      "moduleName": "三角函数与解三角形",
+      "knowledgePoint": "三角恒等变换",
+      "knowledgePointId": "trig-03",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp008",
+      "moduleId": "trig",
+      "moduleName": "三角函数与解三角形",
+      "knowledgePoint": "正弦定理与余弦定理",
+      "knowledgePointId": "trig-05",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp009",
+      "moduleId": "trig",
+      "moduleName": "三角函数与解三角形",
+      "knowledgePoint": "三角形面积与综合应用",
+      "knowledgePointId": "trig-06",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp010",
+      "moduleId": "sequence",
+      "moduleName": "数列",
+      "knowledgePoint": "递推数列",
+      "knowledgePointId": "sequence-04",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp011",
+      "moduleId": "sequence",
+      "moduleName": "数列",
+      "knowledgePoint": "数列与不等式综合",
+      "knowledgePointId": "sequence-06",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp012",
+      "moduleId": "vectors",
+      "moduleName": "平面向量",
+      "knowledgePoint": "向量在几何中的应用",
+      "knowledgePointId": "vectors-05",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp013",
+      "moduleId": "solid",
+      "moduleName": "立体几何与空间向量",
+      "knowledgePoint": "空间点线面位置关系",
+      "knowledgePointId": "solid-01",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp014",
+      "moduleId": "solid",
+      "moduleName": "立体几何与空间向量",
+      "knowledgePoint": "平行与垂直证明",
+      "knowledgePointId": "solid-02",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp015",
+      "moduleId": "solid",
+      "moduleName": "立体几何与空间向量",
+      "knowledgePoint": "空间向量与坐标法",
+      "knowledgePointId": "solid-04",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp016",
+      "moduleId": "analytic",
+      "moduleName": "平面解析几何",
+      "knowledgePoint": "圆锥曲线定义与标准方程",
+      "knowledgePointId": "analytic-02",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp017",
+      "moduleId": "analytic",
+      "moduleName": "平面解析几何",
+      "knowledgePoint": "弦长与焦点弦",
+      "knowledgePointId": "analytic-06",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp018",
+      "moduleId": "analytic",
+      "moduleName": "平面解析几何",
+      "knowledgePoint": "轨迹与定点定值",
+      "knowledgePointId": "analytic-07",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp019",
+      "moduleId": "analytic",
+      "moduleName": "平面解析几何",
+      "knowledgePoint": "解析几何综合",
+      "knowledgePointId": "analytic-08",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp020",
+      "moduleId": "counting",
+      "moduleName": "计数原理与二项式",
+      "knowledgePoint": "分类与分步计数",
+      "knowledgePointId": "counting-01",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp021",
+      "moduleId": "counting",
+      "moduleName": "计数原理与二项式",
+      "knowledgePoint": "二项式定理",
+      "knowledgePointId": "counting-03",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp022",
+      "moduleId": "counting",
+      "moduleName": "计数原理与二项式",
+      "knowledgePoint": "计数模型与限制条件",
+      "knowledgePointId": "counting-04",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp023",
+      "moduleId": "probability",
+      "moduleName": "概率与统计",
+      "knowledgePoint": "随机变量与分布列",
+      "knowledgePointId": "probability-04",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp024",
+      "moduleId": "probability",
+      "moduleName": "概率与统计",
+      "knowledgePoint": "正态分布",
+      "knowledgePointId": "probability-07",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp025",
+      "moduleId": "derivative",
+      "moduleName": "导数及其应用",
+      "knowledgePoint": "零点与不等式证明",
+      "knowledgePointId": "derivative-05",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp026",
+      "moduleId": "modeling",
+      "moduleName": "数学建模与综合探究",
+      "knowledgePoint": "函数模型",
+      "knowledgePointId": "modeling-02",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp027",
+      "moduleId": "modeling",
+      "moduleName": "数学建模与综合探究",
+      "knowledgePoint": "概率统计模型",
+      "knowledgePointId": "modeling-03",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp028",
+      "moduleId": "modeling",
+      "moduleName": "数学建模与综合探究",
+      "knowledgePoint": "优化问题",
+      "knowledgePointId": "modeling-04",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp029",
+      "moduleId": "modeling",
+      "moduleName": "数学建模与综合探究",
+      "knowledgePoint": "数学探究与综合题",
+      "knowledgePointId": "modeling-05",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp030",
+      "moduleId": "algebra",
+      "moduleName": "代数与多项式",
+      "knowledgePoint": "多项式运算",
+      "knowledgePointId": "algebra-01",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp031",
+      "moduleId": "algebra",
+      "moduleName": "代数与多项式",
+      "knowledgePoint": "余式与因式定理",
+      "knowledgePointId": "algebra-02",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp032",
+      "moduleId": "algebra",
+      "moduleName": "代数与多项式",
+      "knowledgePoint": "方程与根的关系",
+      "knowledgePointId": "algebra-03",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    },
+    {
+      "questionId": "kp033",
+      "moduleId": "sets-logic",
+      "moduleName": "集合与常用逻辑用语",
+      "knowledgePoint": "命题及其否定",
+      "knowledgePointId": "sets-logic-03",
+      "mappingStatus": "直接按目标子知识点编写（待人工审校）"
+    }
+  ]
+}

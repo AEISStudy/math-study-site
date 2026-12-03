@@ -20,38 +20,138 @@
 </header>
 
 <main>
-    <!-- 首页 Dashboard -->
+    <!-- 首页 Dashboard：先看整体计划，再进入今日任务 -->
     <section id="page-dashboard" class="page active">
-        <h2>今天，为目标积累一点点。</h2>
-        <div class="card">
-            <p>距离高考还有：<span id="countdown"></span> 天</p>
-            <label>
-                高考日期：
-                <input type="date" id="exam-date">
-                <button id="save-exam-date">保存日期</button>
-            </label>
-        </div>
-
-        <div class="card">
-            <h3>今日学习 · 数学优先</h3>
-            <p>正式学习计划应根据知识点覆盖、掌握度和错题复测动态生成，不固定每天题数或学习时长。</p>
-            <p class="muted">当前版本先提供专题练习与题源索引；云端动态任务和账号同步需在正式部署时接入。</p>
-        </div>
-        <div class="card bank-overview">
-            <h3>数学题库</h3>
-            <div class="bank-counts">
-                <div><strong>100</strong><span>可直接练习</span></div>
-                <div><strong>238</strong><span>题源索引</span></div>
-                <div><strong>3年</strong><span>新高考Ⅰ卷真题来源</span></div>
+        <section class="plan-hero">
+            <div class="plan-hero-copy">
+                <p class="eyebrow">2027 高考数学 · 第一轮复习</p>
+                <h2>60 天，把基础知识学扎实。</h2>
+                <p class="hero-subtitle">先看完整复习目标，再按今天的任务一步一步完成。</p>
+                <div class="plan-hero-meta">
+                    <span><strong>60</strong> 天第一轮</span>
+                    <span><strong>3</strong> 小时 / 天</span>
+                    <span><strong>180</strong> 小时总学习时间</span>
+                </div>
             </div>
-            <p>包含80道新增原创经典题型、200题复习资料索引、两份上传联考试卷索引，以及2023—2025年新课标Ⅰ卷真题来源。</p>
-            <button class="nav-btn" data-page="library">查看题源资料</button>
-        </div>
+            <div class="plan-progress-ring" id="plan-progress-ring" aria-label="第一轮复习进度">
+                <span class="ring-number" id="plan-progress-percent">0%</span>
+                <span class="ring-label">知识点掌握率</span>
+            </div>
+        </section>
 
-        <div class="card">
-            <h3>进入专注时刻</h3>
-            <button id="start-quick-quiz">开始 10 题随机关卡练习</button>
-        </div>
+        <section class="plan-overview card">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">THE BIG PICTURE</p>
+                    <h3>我的第一轮复习总计划</h3>
+                    <p class="muted">目标：按考试大纲完成基础知识复习、基础题训练和知识点检测。</p>
+                </div>
+                <span class="plan-status">60 天计划</span>
+            </div>
+            <div class="overview-metrics">
+                <article class="metric">
+                    <span class="metric-label">高考考查范围知识点</span>
+                    <strong id="syllabus-count">待校验</strong>
+                    <small>按课程标准逐项校验</small>
+                </article>
+                <article class="metric">
+                    <span class="metric-label">当前知识树</span>
+                    <strong><span id="draft-topic-count">77</span></strong>
+                    <small>14 个专题 · 当前草稿目录</small>
+                </article>
+                <article class="metric">
+                    <span class="metric-label">总学习时间</span>
+                    <strong>180 <em>小时</em></strong>
+                    <small>每天 3 小时 × 60 天</small>
+                </article>
+                <article class="metric">
+                    <span class="metric-label">第一轮题量</span>
+                    <strong id="planned-question-count">1,500–2,100 <em>题次</em></strong>
+                    <small>按每天25–35题 × 60天估算；错题复测另计</small>
+                </article>
+            </div>
+            <div class="plan-timeline">
+                <div class="timeline-head">
+                    <strong>第一轮时间轴</strong>
+                    <span id="plan-date-range">2026.12.03 — 2027.01.31（建议起始）</span>
+                </div>
+                <div class="timeline-track"><span></span></div>
+                <div class="timeline-labels"><span>基础概念与公式</span><span>专题基础训练</span><span>复测与补漏</span></div>
+                <p class="timeline-note">起止日期可调整。网站现有题库尚未全部映射到大纲知识点，因此题量和知识点总数会在校验后更新，不将未核验数据计入完成进度。</p>
+            </div>
+        </section>
+
+        <section class="plan-method card">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">DAILY STUDY ROUTINE</p>
+                    <h3>每天 3 小时，按这个节奏复习</h3>
+                </div>
+                <span class="total-time">180 分钟</span>
+            </div>
+            <div class="routine-grid">
+                <article class="routine-item"><span class="routine-time">20 分钟</span><strong>回顾与复测</strong><p>回忆旧知识、复测到期错题</p></article>
+                <article class="routine-item"><span class="routine-time">50 分钟</span><strong>学习新知识</strong><p>概念、公式、性质、例题</p></article>
+                <article class="routine-item"><span class="routine-time">90 分钟</span><strong>专项做题</strong><p>基础题、典型题、必要变式</p></article>
+                <article class="routine-item"><span class="routine-time">20 分钟</span><strong>总结与检测</strong><p>整理错误原因，闭卷检验</p></article>
+            </div>
+            <p class="muted routine-footnote">题量按知识点难度安排：基础知识点约 35–45 题，中等约 25–35 题，重点难点约 15–25 题。实际题量需以映射后的题库和当日任务为准，不为凑题数而降低质量。</p>
+        </section>
+
+        <section class="today-plan card">
+            <div class="section-heading today-heading">
+                <div>
+                    <p class="eyebrow">TODAY’S PLAN</p>
+                    <h3>今日任务</h3>
+                    <p class="muted">先知道今天学什么，再开始专注练习。</p>
+                </div>
+                <div class="day-selector">
+                    <label for="plan-day">复习第</label>
+                    <select id="plan-day" aria-label="选择第一轮复习日"></select>
+                    <span>天</span>
+                </div>
+            </div>
+            <div class="today-summary">
+                <div><strong id="today-topic-count">—</strong><span>今日知识点</span></div>
+                <div><strong>3 小时</strong><span>今日学习时长</span></div>
+                <div><strong id="today-question-target">按难度安排</strong><span>今日做题目标</span></div>
+            </div>
+            <div id="today-topic-list" class="today-topic-list">
+                <p class="muted">正在读取知识点目录……</p>
+            </div>
+            <div class="today-steps">
+                <h4>每个知识点按四步复习</h4>
+                <ol>
+                    <li>先回忆概念、公式和适用条件</li>
+                    <li>看懂 2–3 道代表例题，讲清思路</li>
+                    <li>独立完成对应基础题与典型题</li>
+                    <li>闭卷检测，错题安排 1 / 3 / 7 天复测</li>
+                </ol>
+            </div>
+            <div class="today-actions">
+                <button id="start-today-quiz" class="primary-action">开始今日知识点专项练习</button>
+                <button id="mark-today-complete" class="secondary-action">标记今日复习完成</button>
+            </div>
+            <p id="today-completion-note" class="completion-note" aria-live="polite"></p>
+        </section>
+
+        <section class="dashboard-secondary">
+            <div class="card bank-overview">
+                <h3>现有数学题库</h3>
+                <div class="bank-counts">
+                    <div><strong>133</strong><span>可直接练习</span></div>
+                    <div><strong>238</strong><span>题源索引</span></div>
+                    <div><strong>3 年</strong><span>新高考Ⅰ卷来源</span></div>
+                </div>
+                <p>当前 133 道互动题已覆盖知识树中的 77 个子知识点；原有题目映射为初步分类，新补 32 道基础覆盖题，仍需人工审校并继续扩充每个知识点的训练量。</p>
+                <button class="nav-btn" data-page="library">查看题源资料</button>
+            </div>
+            <div class="card exam-date-card">
+                <h3>考试倒计时</h3>
+                <p>距离高考还有 <strong id="countdown"></strong> 天</p>
+                <label>高考日期：<input type="date" id="exam-date"><button id="save-exam-date">保存日期</button></label>
+            </div>
+        </section>
     </section>
 
     <!-- 题库练习 -->
@@ -76,7 +176,7 @@
                     <option value="概率统计">概率统计</option>
                     <option value="计数原理">计数原理</option>
                     <option value="导数综合">导数综合</option>
-                    <option value="数学建模">数学建模</option>
+                    <option value="数学建模">数学建模</option>\n                    <option value="代数与多项式">代数与多项式</option>
                 </select>
             </label>
             <label>
@@ -138,7 +238,7 @@
                     <option value="概率统计">概率统计</option>
                     <option value="计数原理">计数原理</option>
                     <option value="导数综合">导数综合</option>
-                    <option value="数学建模">数学建模</option>
+                    <option value="数学建模">数学建模</option>\n                    <option value="代数与多项式">代数与多项式</option>
                 </select>
             </label>
             <button id="load-wrong-list">加载错题</button>
@@ -164,7 +264,7 @@
     <section id="page-library" class="page">
         <h2>题源资料</h2>
         <div class="card">
-            <p>这里集中整理上传资料、联考试卷和历年新高考Ⅰ卷真题来源。原卷文件应通过登录后的私有存储访问；此索引不公开复制原卷。</p>
+            <p>这里集中整理上传资料、联考试卷和历年新高考Ⅰ卷真题来源。当前 238 条来源记录仅做专题级索引，尚未映射到具体子知识点，也不直接进入今日专项练习。原卷文件应通过登录后的私有存储访问；此索引不公开复制原卷。</p>
             <label>搜索题号或知识点：<input id="source-search" type="search" placeholder="例如：导数、source200-025"></label>
             <label>来源类型：
                 <select id="source-kind">
@@ -219,6 +319,16 @@
                 </tbody>
             </table>
         </div>
+        <div class="card">
+            <h3>按知识点掌握情况</h3>
+            <p class="muted">根据实际答题记录统计。初步掌握建议至少完成 5 次相关练习且正确率达到 80%；这只是阶段性指标，不代表高考水平认证。</p>
+            <div class="topic-report-wrap">
+                <table id="stat-by-topic">
+                    <thead><tr><th>专题 / 知识点</th><th>练习数</th><th>正确率</th><th>状态</th></tr></thead>
+                    <tbody><tr><td colspan="4">正在读取知识点与练习记录……</td></tr></tbody>
+                </table>
+            </div>
+        </div>
     </section>
 </main>
 
@@ -229,6 +339,6 @@
 <script src="app.js"></script>
 <script src="quiz.js"></script>
 <script src="report.js"></script>
-<script src="library.js"></script>
+<script src="library.js"></script>\n<script src="study-plan.js"></script>
 </body>
 </html>

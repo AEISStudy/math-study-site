@@ -1,11 +1,11 @@
 {
-  "version": "bank-v2.1",
+  "version": "bank-v2.4-knowledge-mapped",
   "created": "2026-12-03",
   "examTarget": "2027年河北高考数学（新高考Ⅰ卷）",
-  "directPracticeQuestionCount": 100,
+  "directPracticeQuestionCount": 133,
   "directPracticeBreakdown": {
     "legacySeedQuestions": 20,
-    "newOriginalQuestions": 80
+    "newOriginalQuestions": 113
   },
   "sourceQuestionIndexCount": 238,
   "sourceQuestionBreakdown": {
@@ -15,33 +15,35 @@
   },
   "pastPaperSourcesCount": 3,
   "pastPaperQuestionCount": 63,
-  "totalQuestionRecords": 338,
+  "totalQuestionRecords": 371,
   "sourcePaperCount": 7,
   "notes": [
-    "100道可直接互动练习题；其中80道为本次新增原创/经典题型，20道为旧版基础题种子，仍需二次审校。",
-    "238道来源题已建立题号、原卷页码、初步知识点和答案索引；当前尚未把扫描原题全部转换为可交互题。",
-    "2023-2025新课标Ⅰ卷已登记为河北适用真题来源，题目需后续逐题拆解、标注和校验。",
-    "用户上传的原卷PDF应放入Supabase私有Storage并使用登录权限/签名URL，不要直接作为Vercel公开静态资源。",
-    "课本例题和课后练习：已建立教材基础层；实际导入前需确认教材出版社/版本与可使用材料。80道新增题为教材典型题型/经典方法原创改编，不冒称教材原题。"
+    "当前共有133道可直接互动练习题：20道旧版基础种子题、80道原V2新增原创题、33道V2.4大纲知识点基础覆盖题。",
+    "100道原有互动题已依据题干与解析初步映射到具体子知识点，属于机器辅助初标，需逐题人工审校；新增33道题分别补齐原先缺少直接练习的子知识点，均为基础检测题，需人工审校与试做。",
+    "当前topic-tree.json含14个专题、77个子知识点。现有互动题已为77个子知识点建立至少1道题的覆盖入口，但覆盖数量与难度仍不均衡，不能视为完整的一轮题量。",
+    "238道来源题仍是题号/题源索引，未全部转换成可交互题；索引标签不能替代逐题内容与精确知识点复核。",
+    "2023—2025新课标Ⅰ卷登记为真题来源；需后续逐题拆解、标注和校验。原卷资料应使用授权私有存储，不应直接作为公开静态资源。",
+    "第一轮正式题量应在逐题审校、难度分层和复测题设计完成后核定。"
   ],
-  "totalQuestionItemsInResources": 401,
+  "totalQuestionItemsInResources": 434,
   "directPracticeModuleCounts": {
     "函数": 11,
-    "数列": 11,
-    "三角函数": 10,
-    "平面向量": 9,
-    "立体几何": 9,
-    "解析几何": 10,
+    "数列": 13,
+    "三角函数": 13,
+    "平面向量": 10,
+    "立体几何": 12,
+    "解析几何": 14,
     "概率统计": 10,
-    "集合与逻辑": 9,
-    "不等式与最值": 5,
-    "复数": 5,
-    "计数原理": 1,
-    "导数综合": 9,
-    "数学建模": 1
+    "集合与逻辑": 10,
+    "不等式与最值": 9,
+    "复数": 7,
+    "计数原理": 6,
+    "导数综合": 10,
+    "数学建模": 5,
+    "代数与多项式": 3
   },
   "directPracticeTypeCounts": {
-    "选择题": 88,
+    "选择题": 121,
     "填空题": 12
   }
 }
